@@ -123,8 +123,31 @@ class RetrievalAgent:
         evidence = []
         warnings = []
         lower = question.casefold()
-        simulated_requested = any(term in lower for term in
-                                  ("simulated", "synthetic", "example metropolitan university"))
+        # Identify explicit requests for illustrative internal data
+        simulated_requested = any(
+            term in lower for term in (
+                "simulated",
+                "synthetic",
+                "fictional",
+                "example metropolitan university",
+                "institutional_performance.xlsx",
+                "institutional_performance.txt"
+            )
+        )
+
+        # Identify requests combining a real institution
+        # with simulated internal evidence
+        mixed_evidence_requested = (
+            simulated_requested and bool(providers)
+        )
+
+        if mixed_evidence_requested:
+            warnings.append(
+                "This request combines simulated internal institutional "
+                "data with genuine public institutional evidence. "
+                "Simulated figures do not represent actual performance "
+                "of the named university."
+            )
 
         # A request explicitly about fictional school data must not route to real
         # provider continuation merely because it mentions retention.
@@ -138,8 +161,25 @@ class RetrievalAgent:
         document_context_requested = any(term in lower for term in
                                          ("annual report", "strategy", "strategic", "policy",
                                           "governance", "institutional documents"))
-        use_semantic = (not providers or not official_statistical_question
-                        or document_context_requested)
+        use_semantic = (
+            not official_statistical_question
+            or (bool(providers) and document_context_requested)
+        )
+
+        # Do not retrieve unrelated institutional documents
+        # when an official statistics request has no verified provider.
+        if official_statistical_question and not providers:
+            use_semantic = False
+
+            warnings.append(
+                "No verified higher education provider could be "
+                "identified for the requested official statistics. "
+                "No alternative institution has been assumed."
+            )
+
+        # Explicit simulated-data requests remain supported.
+        if simulated_requested:
+            use_semantic = True
         # Do not substitute older annual-report claims when the official NSS
         # workbook was explicitly requested. Policy and historical document
         # questions still permit semantic retrieval.
@@ -149,12 +189,51 @@ class RetrievalAgent:
         documents = (search_documents(question=question, n_results=self.top_k)
                      if use_semantic else [])
         for doc in documents:
+
+            data_type = doc.get("data_type", "unknown")
+            content = doc["text"]
+
+            is_simulated = (
+                data_type in (
+                    "simulated",
+                    "simulated_institutional_data"
+                )
+                or doc["source"].lower() in (
+                    "institutional_performance.xlsx",
+                    "institutional_performance.txt"
+                )
+            )
+
+            if is_simulated:
+
+                # Do not use simulated data as a substitute
+                # for actual named-provider performance.
+                if providers and not simulated_requested:
+                    continue
+
+                data_type = "simulated_institutional_data"
+
+                content = (
+                    "DATA PROVENANCE: SIMULATED INTERNAL "
+                    "INSTITUTIONAL DATA.\n"
+                    "Institution: Fictional Example Metropolitan "
+                    "University.\n"
+                    "Purpose: Illustrative internal management "
+                    "information for research and demonstration.\n"
+                    "These figures do not represent actual "
+                    "performance of UEL or any other real "
+                    "higher education institution.\n\n"
+                    + content
+                )
+
             evidence.append({
                 "source_id": f"Source {len(evidence) + 1}",
-                "document": doc["source"], "section": doc["section"],
-                "content": doc["text"], "distance": doc["distance"],
+                "document": doc["source"],
+                "section": doc["section"],
+                "content": content,
+                "distance": doc["distance"],
                 "source_type": doc.get("source_type", "unknown"),
-                "data_type": doc.get("data_type", "unknown"),
+                "data_type": data_type,
                 "source_url": doc.get("source_url", ""),
                 "page_number": doc.get("page_number", 0),
                 "row_number": doc.get("row_number", 0),

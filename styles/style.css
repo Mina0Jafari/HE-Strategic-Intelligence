@@ -1,61 +1,25 @@
-
-/* =====================================
-   HE STRATEGIC INTELLIGENCE
-   Application Stylesheet
-   ===================================== */
-
-/* Main application background */
-.stApp {
-    background-color: #F7F9FC;
-}
-
-/* Headings */
-h1, h2, h3 {
-    color: #003054;
-}
-
-/* Project banner */
-.project-banner {
-    background-color: #003054;
-    padding: 30px;
-    border-radius: 12px;
-    color: white;
-    margin-bottom: 25px;
-}
-
-.project-banner h1 {
-    color: white;
-    font-size: 34px;
-    margin-bottom: 10px;
-}
-
-.project-banner p {
-    color: #E0EAF2;
-    font-size: 16px;
-    margin-bottom: 0;
-}
-
-/* Information cards */
-.info-card {
-    background-color: white;
-    padding: 20px;
-    border: 1px solid #E0E6ED;
-    border-radius: 10px;
-    min-height: 115px;
-}
-
-.info-card h4 {
-    color: #003054;
-    margin: 0 0 8px 0;
-}
-
-.info-card p {
-    color: #526575;
-    margin: 0;
-}
-
-/* Primary buttons */
-div.stButton > button[kind="primary"] {
-    background-color: #003054;
-    border-color: #003054;
-}
+/* HE Strategic Intelligence — restrained academic workspace */
+:root { --he-navy: #003054; --he-slate: #526575; --he-border: #dce4ec; }
+.stApp { background: #f7f9fc; color: #172b3b; }
+[data-testid="stHeader"] { background: #f7f9fc; }
+[data-testid="stMainBlockContainer"] { max-width: 1160px; padding-top: 2.4rem; padding-bottom: 2rem; }
+[data-testid="stSidebar"] { background: #edf2f7; border-right: 1px solid var(--he-border); }
+[data-testid="stSidebar"] h1 { font-size: 1.45rem; line-height: 1.2; color: var(--he-navy); }
+h1, h2, h3 { color: var(--he-navy); letter-spacing: -0.025em; }
+.project-banner { background: #003054; padding: 1.8rem 2rem; border-radius: 14px; margin-bottom: .65rem; border: 1px solid #003054; }
+.project-banner .eyebrow { color: #b9d1e4; font-size: .72rem; font-weight: 650; letter-spacing: .1em; margin-bottom: .5rem; }
+.project-banner h1 { color: white; font-size: clamp(1.65rem, 3vw, 2.35rem); margin: 0 0 .35rem; padding: 0; line-height: 1.15; }
+.project-banner p { color: #e0eaf2; margin: 0; font-size: 1rem; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-color: var(--he-border); }
+[data-testid="stMetric"] { background: white; border: 1px solid var(--he-border); border-radius: 10px; padding: 1rem; }
+[data-testid="stMetricValue"] { color: var(--he-navy); font-size: 1.75rem; }
+.stButton button, .stDownloadButton button { border-radius: 8px; min-height: 2.65rem; font-weight: 600; }
+.stButton button[kind="primary"] { background: var(--he-navy); border-color: var(--he-navy); color: white; }
+.stButton button[kind="primary"]:hover { background: #174e75; border-color: #174e75; }
+.stButton button[kind="secondary"], .stDownloadButton button { background: white; color: var(--he-navy); border: 1px solid #c7d4df; }
+.stButton button:focus-visible, .stDownloadButton button:focus-visible { outline: 3px solid #648caf; outline-offset: 2px; }
+[data-testid="stTextArea"] textarea { background: white; color: #172b3b; line-height: 1.5; }
+[data-testid="stMarkdownContainer"] { line-height: 1.65; }
+[data-testid="stTabs"] button[role="tab"] { font-weight: 600; }
+[data-testid="stExpander"] { background: white; border-radius: 8px; }
+@media (max-width: 640px) { .project-banner { padding: 1.25rem; } [data-testid="stMainBlockContainer"] { padding-top: 1.5rem; } }

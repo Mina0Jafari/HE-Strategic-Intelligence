@@ -577,6 +577,160 @@ class RetrievalAgentTests(unittest.TestCase):
             )
         )
 
+    def test_unverified_provider_blocks_semantic_retrieval(self):
+
+        plan = self.make_plan(
+            sources=["ofs_outcomes"],
+            providers=[]
+        )
+
+        with (
+            patch.object(
+                retrieval,
+                "plan_question",
+                return_value=plan
+            ),
+            patch.object(
+                retrieval,
+                "search_documents"
+            ) as search,
+            patch.object(
+                retrieval,
+                "analyse_ofs_outcomes"
+            ) as outcomes
+        ):
+
+            result = self.agent.run(
+                "What was the official OfS continuation "
+                "rate for Northbridge Metropolitan University?"
+            )
+
+        search.assert_not_called()
+        outcomes.assert_not_called()
+
+        self.assertEqual(result["evidence_count"], 0)
+
+        self.assertTrue(
+            any(
+                "No verified higher education provider"
+                in warning
+                for warning in result["warnings"]
+            )
+        )
+
+
+    def test_simulated_evidence_excluded_for_real_provider(self):
+
+        plan = self.make_plan(
+            sources=["institutional"],
+            providers=[self.uel]
+        )
+
+        simulated_document = {
+            **self.document,
+            "source": "institutional_performance.txt",
+            "data_type": "simulated",
+            "text": "Fictional institutional performance."
+        }
+
+        with (
+            patch.object(
+                retrieval,
+                "plan_question",
+                return_value=plan
+            ),
+            patch.object(
+                retrieval,
+                "search_documents",
+                return_value=[
+                    self.document,
+                    simulated_document
+                ]
+            )
+        ):
+
+            result = self.agent.run(
+                "What are the University of East London's "
+                "strategic priorities?"
+            )
+
+        self.assertEqual(result["evidence_count"], 1)
+
+        self.assertEqual(
+            result["evidence"][0]["data_type"],
+            "public"
+        )
+
+
+    def test_explicit_mixed_evidence_provenance(self):
+
+        plan = self.make_plan(
+            sources=["institutional"],
+            providers=[self.uel]
+        )
+
+        simulated_document = {
+            **self.document,
+            "source": "institutional_performance.txt",
+            "data_type": "simulated",
+            "text": "Fictional institutional performance."
+        }
+
+        with (
+            patch.object(
+                retrieval,
+                "plan_question",
+                return_value=plan
+            ),
+            patch.object(
+                retrieval,
+                "search_documents",
+                return_value=[
+                    self.document,
+                    simulated_document
+                ]
+            )
+        ):
+
+            result = self.agent.run(
+                "Compare simulated institutional performance "
+                "with the University of East London's "
+                "strategic priorities."
+            )
+
+        self.assertEqual(result["evidence_count"], 2)
+
+        data_types = [
+            item["data_type"]
+            for item in result["evidence"]
+        ]
+
+        self.assertIn("public", data_types)
+
+        self.assertIn(
+            "simulated_institutional_data",
+            data_types
+        )
+
+        self.assertTrue(
+            any(
+                "simulated internal institutional data"
+                in warning
+                for warning in result["warnings"]
+            )
+        )
+
+        simulated_evidence = next(
+            item for item in result["evidence"]
+            if item["data_type"] ==
+            "simulated_institutional_data"
+        )
+
+        self.assertIn(
+            "Fictional Example Metropolitan University",
+            simulated_evidence["content"]
+        )
+
 
 # ==========================================
 # ANALYSIS AGENT TESTS
@@ -1144,6 +1298,56 @@ class OrchestratorAgentTests(unittest.TestCase):
         ):
             self.run_workflow()
 
+        self.reporting.run.assert_not_called()
+
+    def test_warnings_preserved_in_completed_workflow(self):
+
+        warnings = [
+            "Simulated and public evidence must be distinguished."
+        ]
+
+        self.retrieval.run.return_value = {
+            "evidence": self.evidence,
+            "warnings": warnings
+        }
+
+        result = self.run_workflow()
+
+        self.assertEqual(
+            result["status"],
+            "completed"
+        )
+
+        self.assertEqual(
+            result["warnings"],
+            warnings
+        )
+
+
+    def test_warnings_preserved_in_insufficient_evidence_workflow(self):
+
+        warnings = [
+            "No verified provider could be identified."
+        ]
+
+        self.retrieval.run.return_value = {
+            "evidence": [],
+            "warnings": warnings
+        }
+
+        result = self.run_workflow()
+
+        self.assertEqual(
+            result["status"],
+            "insufficient_evidence"
+        )
+
+        self.assertEqual(
+            result["warnings"],
+            warnings
+        )
+
+        self.analysis.run.assert_not_called()
         self.reporting.run.assert_not_called()
 
 

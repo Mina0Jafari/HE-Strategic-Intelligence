@@ -28,6 +28,7 @@ class OrchestratorAgent:
         retrieval_result = self.retrieval_agent.run(question)
 
         evidence = retrieval_result["evidence"]
+        warnings = retrieval_result.get("warnings", [])
 
         execution_log.append({
             "agent": "Retrieval Agent",
@@ -40,8 +41,12 @@ class OrchestratorAgent:
             return {
                 "question": question,
                 "status": "insufficient_evidence",
-                "report": "No supporting evidence was retrieved.",
+                "report": (
+                    "Insufficient supporting evidence was retrieved "
+                    "to answer this question reliably."
+                ),
                 "evidence": [],
+                "warnings": warnings,
                 "execution_log": execution_log,
                 "total_seconds": round(
                     time.perf_counter() - start_time, 2
@@ -106,6 +111,7 @@ class OrchestratorAgent:
             "report": reporting_result["report"],
             "analysis": analysis_result["analysis"],
             "evidence": evidence,
+            "warnings": warnings,
             "execution_log": execution_log,
             "total_seconds": round(
                 time.perf_counter() - start_time, 2
