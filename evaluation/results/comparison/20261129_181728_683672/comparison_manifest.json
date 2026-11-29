@@ -1,0 +1,56 @@
+{
+  "run_id": "20261129_181728_683672",
+  "timestamp_utc": "2026-11-29T18:41:01.651383+00:00",
+  "experiment": "Standalone vs single-agent RAG vs multi-agent RAG",
+  "model": "gpt-4.1-mini",
+  "top_k": 3,
+  "question_file": "evaluation\\test_questions.csv",
+  "question_file_sha256": "dc83929d6af12edc6f32361798b9bb32026e8ce5f0f6ce8803b5c5cef03afdd3",
+  "question_count": 33,
+  "full_benchmark_question_count": 33,
+  "run_mode": "full",
+  "implementation_sha256": {
+    "compare_systems.py": "9dbb50d123ff18bc3664d3ba5054f57882296e9e69949666ff46c1c3e148a417",
+    "agents/retrieval_agent.py": "dbf25f0761498818fb8357da55fa2295b46e18de2171373d42c5dbcc08b1dab6",
+    "agents/analysis_agent.py": "5619d4222b6780f62ab5b107d91136f790e795a06e20357a006f92193c58d4ce",
+    "agents/reporting_agent.py": "f8fda70857d2c6c7796cc554bdea39006c1249c660e250e87b364fa1ef75fe18",
+    "ingestion/query_planner.py": "c7d29d9dcb06dc723173c55c043d44c16dcbdf2b306c0213097d19c759f52d7a",
+    "ingestion/source_router.py": "024806a95fb81568e768293ac1b870ea9519da45fca0bfae64799646d89427e1",
+    "analysis/nss_analysis.py": "d69e2b2b3000b9a25fc7d116e43b5f96696092d62de82871f4e9c3d87af158dd",
+    "analysis/ofs_outcomes_analysis.py": "a51bf1a08731ad415330baa693ba4d953fec94c1625c9c747d22d0b2b1998351",
+    "analysis/hesa_analysis.py": "d7b0cd448bd3244803fd701e891461693a94915d9b452d8d5cc171f7ff33dbf3"
+  },
+  "source_data_sha256": {
+    "data/hesa_provider_enrolments.csv": "b11d46c74689055d28a3839a378d310ecb8e2ea9175143d13a4ea34d73b3d80f",
+    "data/external/nss/NSS26_Summary_Taught_Full-time.xlsx": "dcc96ec579c7ed4d12338fad613ccebd221f930bf8e3a807f5ab2b3ce6b8b939",
+    "data/external/source_hub/ofs/student_outcomes_each_provider_Feb2026.zip": "52cea66dfe2eaa97120b32a465dd60ca263b00cb155626380c3c10b1b431e085"
+  },
+  "systems": [
+    "standalone",
+    "single_rag",
+    "multi_agent"
+  ],
+  "git_commit": "7947a4f88207bfdb5aaea793652466493e983a27",
+  "git_working_tree_clean": true,
+  "total_response_records": 99,
+  "successful_responses": 97,
+  "failed_responses": 0,
+  "insufficient_evidence_responses": 2,
+  "methodology_notes": [
+    "All systems use the same configured model.",
+    "Both RAG systems share one retrieval result per question.",
+    "Both RAG systems receive identical source evidence.",
+    "Retrieval time is included in RAG total time.",
+    "Standalone LLM receives no private institutional evidence.",
+    "Structured analysis tools are shared through RetrievalAgent.",
+    "Multi-agent generation tokens combine analysis and reporting calls.",
+    "Both RAG total token counts also include one shared planning call per question.",
+    "Unknown token usage remains null, not zero.",
+    "Retrieval warnings and planner methods are retained per question.",
+    "Timing is paired per question, with the same retrieval duration assigned to both RAG variants.",
+    "Question-level retrieval is executed before generation.",
+    "Response quality requires separate reference-based evaluation.",
+    "Results are from a fixed dataset snapshot at execution time.",
+    "No separate response-quality or correctness scores are implied by the runner."
+  ]
+}
