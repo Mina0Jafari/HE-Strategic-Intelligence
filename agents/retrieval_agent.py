@@ -149,8 +149,39 @@ class RetrievalAgent:
                 "of the named university."
             )
 
-        # A request explicitly about fictional school data must not route to real
-        # provider continuation merely because it mentions retention.
+        # Identify explicit requests for official statistical evidence
+        official_data_requested = any(
+            term in lower for term in (
+                "official",
+                "office for students",
+                "hesa",
+                "ukprn",
+                "continuation",
+                "sector average",
+                "national average"
+            )
+        ) or bool(re.search(r"\bofs\b", lower))
+
+        # Recognise unnamed internal school-level retention questions
+        internal_retention_requested = (
+            not providers
+            and "institutional" in sources
+            and wants_retention_analysis(question)
+            and bool(re.search(r"\bschools?\b", lower))
+            and "retention" in lower
+            and not official_data_requested
+            and not re.search(r"\buniversity\b|\buel\b", lower)
+        )
+
+        if internal_retention_requested:
+            simulated_requested = True
+
+            warnings.append(
+                "No institution was specified. School-level retention "
+                "analysis uses the simulated Example Metropolitan "
+                "University dataset for illustrative purposes."
+            )
+
         if simulated_requested and not providers:
             sources.discard("ofs_outcomes")
 

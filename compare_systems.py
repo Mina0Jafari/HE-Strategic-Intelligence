@@ -360,6 +360,15 @@ Requirements:
   published university and official sector data.
 - Do not present synthetic institutional figures
   as actual University of East London figures.
+- Simulated internal institutional data represents
+  fictional Example Metropolitan University.
+- Explicitly correct any question that incorrectly
+  attributes simulated figures to a real institution.
+- Do not describe official public evidence as simulated.
+- Evidence from different reporting periods cannot
+  establish or rule out earlier causal relationships.
+- Frame recommendations conditionally when supporting
+  evidence is incomplete.
 """
 
 
@@ -666,7 +675,8 @@ def run(limit=None, question_file=None):
     client = OpenAI()
 
     retriever = RetrievalAgent(
-        top_k=TOP_K
+        top_k=TOP_K,
+        model=MODEL
     )
 
     analyser = AnalysisAgent(
@@ -836,6 +846,12 @@ def run(limit=None, question_file=None):
             # RAG architectures, even though it runs only once in this
             # paired-evidence experiment. Do not charge standalone LLM.
             generation_usage = normalise_usage(usage)
+            if status == "insufficient_evidence":
+                generation_usage = {
+                    "input_tokens": 0,
+                    "output_tokens": 0,
+                    "total_tokens": 0,
+                }
             billed_usage = (generation_usage if system_name == "standalone"
                             else combine_usage(planning_usage, generation_usage))
 
@@ -891,6 +907,23 @@ def run(limit=None, question_file=None):
             }
 
             records.append(record)
+            
+            checkpoint_path = (
+                output_dir / "comparison_checkpoint.json"
+            )
+
+            temporary_path = checkpoint_path.with_suffix(".tmp")
+
+            temporary_path.write_text(
+                json.dumps(
+                    records,
+                    indent=2,
+                    ensure_ascii=False
+                ),
+                encoding="utf-8"
+            )
+
+            temporary_path.replace(checkpoint_path)
 
             print(
                 f"  Status: {status}; "
@@ -935,6 +968,11 @@ def run(limit=None, question_file=None):
         ),
         "failed_responses": sum(
             record["status"] == "error"
+            for record in records
+        ),
+
+        "insufficient_evidence_responses": sum(
+            record["status"] == "insufficient_evidence"
             for record in records
         ),
         "methodology_notes": [

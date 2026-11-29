@@ -1,0 +1,7 @@
+question_id,category,system,model,status,retrieval_seconds,generation_seconds,total_seconds,input_tokens,output_tokens,total_tokens,planning_input_tokens,planning_output_tokens,generation_input_tokens,generation_output_tokens,generation_total_tokens,planning_method,selected_sources,retrieval_warnings,evidence_count,error
+Q01,retention,standalone,gpt-4.1-mini,ok,0.0,7.1373,7.1373,309,388,697,,,309,388,697,,[],[],0,
+Q01,retention,single_rag,gpt-4.1-mini,ok,4.3717,8.3676,12.7392,1251,729,1980,288,48,963,681,1644,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],4,
+Q01,retention,multi_agent,gpt-4.1-mini,ok,4.3717,26.2951,30.6667,4353,1990,6343,288,48,4065,1942,6007,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],4,
+Q02,retention,standalone,gpt-4.1-mini,ok,0.0,4.8222,4.8222,312,404,716,,,312,404,716,,[],[],0,
+Q02,retention,single_rag,gpt-4.1-mini,ok,3.156,8.0856,11.2415,1322,776,2098,291,65,1031,711,1742,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],4,
+Q02,retention,multi_agent,gpt-4.1-mini,ok,3.156,27.8415,30.9975,4642,2227,6869,291,65,4351,2162,6513,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],4,
