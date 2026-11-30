@@ -212,7 +212,13 @@ def about():
     st.write('**Supervisor:** Dr. Sujit Biswas')
     st.write('This research explores how a multi-agent AI framework can retrieve and synthesise internal institutional and external sector evidence for strategic decision support.')
     st.subheader('Research objectives')
-    st.markdown('- Review relevant AI decision-support, RAG and multi-agent literature.\n- Design an architecture for internal and external evidence integration.\n- Develop a functional LLM-based prototype.\n- Evaluate the prototype through scenario-based testing and qualitative usability analysis.')
+
+    st.markdown("""
+    - **Review:** Critically examine existing AI and strategic decision-support approaches in higher education.
+    - **Design:** Develop a multi-agent RAG architecture integrating heterogeneous internal and external evidence sources.
+    - **Implement:** Build a functional AI-powered strategic decision-support prototype.
+    - **Evaluate:** Assess the framework's effectiveness, performance and limitations through systematic comparative evaluation.
+    """)    
     st.subheader('Responsible use')
     st.write('Simulated internal records are used instead of confidential university data. Public sources retain their own provenance. Outputs are decision-support material, not verified institutional decisions; human review and appropriate data governance are required.')
 
