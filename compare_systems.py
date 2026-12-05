@@ -65,7 +65,7 @@ TOP_K = 5
 QUESTION_FILE = (
     ROOT
     / "evaluation"
-    / "benchmark_questions.csv"
+    / "test_questions.csv"
 )
 
 RESULTS_DIR = (
