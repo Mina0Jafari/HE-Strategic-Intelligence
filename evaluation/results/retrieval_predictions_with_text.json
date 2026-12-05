@@ -5,7 +5,7 @@
     "expected_source_provisional": "institutional_performance.txt",
     "expected_section_provisional": "STUDENT RETENTION",
     "label_status": "provisional",
-    "latency_seconds": 2.6547,
+    "latency_seconds": 0.7467,
     "retrieved": [
       {
         "rank": 1,
@@ -13,71 +13,71 @@
         "section": "STUDENT RETENTION",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.3866196572780609,
-        "text": "STUDENT RETENTION\nOverall student retention rate: 84%.\nPrevious year retention rate: 87%.\nInstitutional retention target: 90%.\nRetention among first-year undergraduate students: 79%.\nRetention among postgraduate taught students: 91%."
+        "distance": 0.4817746877670288,
+        "text": "STUDENT RETENTION\nReporting Period: 2024/25\nSimulated institution-wide student retention rate: 84%.\nSimulated previous-year institution-wide retention rate: 87%.\nInstitutional retention target: 90%.\nSimulated first-year undergraduate retention rate: 79%.\nSimulated postgraduate taught retention rate: 91%.\nThe institution-wide and student-category indicators above are independently specified synthetic values. They are not calculated from the school-level records in the accompanying Excel workbook.\nThe Excel workbook contains undergraduate retention rates for five schools across four academic years. School-level retention comparisons and percentage-point changes should be calculated directly from those records."
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 7,
-        "distance": 0.5471023321151733,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
+        "row_number": 9,
+        "distance": 0.578890323638916,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 9,
-        "distance": 0.582404375076294,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
+        "row_number": 8,
+        "distance": 0.5909914970397949,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 6,
-        "distance": 0.5862512588500977,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
+        "row_number": 14,
+        "distance": 0.5934906601905823,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2021/22\nSchool: CSC\nLevel: Undergraduate\nRetention Rate: 92\nTarget: 90"
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 3,
-        "distance": 0.587039053440094,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 82\nTarget: 90"
+        "row_number": 17,
+        "distance": 0.5962624549865723,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: CSC\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 2,
-        "distance": 0.597931981086731,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 85\nTarget: 90"
+        "row_number": 4,
+        "distance": 0.6037470698356628,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 8,
-        "distance": 0.5995358824729919,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
+        "row_number": 7,
+        "distance": 0.6050719618797302,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 5,
-        "distance": 0.6091314554214478,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Computing\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
+        "row_number": 6,
+        "distance": 0.6073043346405029,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2021/22\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 91\nTarget: 90"
       }
     ]
   },
@@ -87,7 +87,7 @@
     "expected_source_provisional": "institutional_performance.txt",
     "expected_section_provisional": "STUDENT RETENTION",
     "label_status": "provisional",
-    "latency_seconds": 0.3376,
+    "latency_seconds": 0.2553,
     "retrieved": [
       {
         "rank": 1,
@@ -95,71 +95,71 @@
         "section": "STUDENT RETENTION",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.6085466146469116,
-        "text": "STUDENT RETENTION\nOverall student retention rate: 84%.\nPrevious year retention rate: 87%.\nInstitutional retention target: 90%.\nRetention among first-year undergraduate students: 79%.\nRetention among postgraduate taught students: 91%."
+        "distance": 0.6778290271759033,
+        "text": "STUDENT RETENTION\nReporting Period: 2024/25\nSimulated institution-wide student retention rate: 84%.\nSimulated previous-year institution-wide retention rate: 87%.\nInstitutional retention target: 90%.\nSimulated first-year undergraduate retention rate: 79%.\nSimulated postgraduate taught retention rate: 91%.\nThe institution-wide and student-category indicators above are independently specified synthetic values. They are not calculated from the school-level records in the accompanying Excel workbook.\nThe Excel workbook contains undergraduate retention rates for five schools across four academic years. School-level retention comparisons and percentage-point changes should be calculated directly from those records."
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 3,
-        "distance": 0.6750513315200806,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 82\nTarget: 90"
+        "row_number": 21,
+        "distance": 0.7143573760986328,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: RDSBL\nLevel: Undergraduate\nRetention Rate: 82\nTarget: 90"
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 2,
-        "distance": 0.6851171255111694,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 85\nTarget: 90"
+        "row_number": 4,
+        "distance": 0.7176499962806702,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 7,
-        "distance": 0.6883505582809448,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
+        "row_number": 20,
+        "distance": 0.7217394113540649,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: RDSBL\nLevel: Undergraduate\nRetention Rate: 85\nTarget: 90"
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 9,
-        "distance": 0.7101479768753052,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
+        "row_number": 19,
+        "distance": 0.722248911857605,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: RDSBL\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 6,
-        "distance": 0.7229474782943726,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
+        "row_number": 9,
+        "distance": 0.730060875415802,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 8,
-        "distance": 0.7325680255889893,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
+        "row_number": 5,
+        "distance": 0.7325449585914612,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 83\nTarget: 90"
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 5,
-        "distance": 0.7805942296981812,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Computing\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
+        "row_number": 8,
+        "distance": 0.7350304126739502,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       }
     ]
   },
@@ -169,25 +169,25 @@
     "expected_source_provisional": "institutional_performance.txt",
     "expected_section_provisional": "STRATEGIC PRIORITIES",
     "label_status": "provisional",
-    "latency_seconds": 0.2598,
+    "latency_seconds": 0.1756,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 52",
-        "page_number": 52,
+        "source": "institutional_performance.txt",
+        "section": "STRATEGIC PRIORITIES",
+        "page_number": 0,
         "row_number": 0,
-        "distance": 0.9444906711578369,
-        "text": "future development. \nThe Board has primary responsibility for all the affairs of the institution, including setting its \ngeneral strategic direction as follows: \nCorporate Governance\n1. To set, and agree, the mission, strategic vision, and values of the institution, with the \nUniversity Executive Board. \n2. To agree long-term academic and business plans and key performance indicators and \nensure that these meet the interests of stakeholders, especially staff and current and \nfuture students.\n3. To ensure that processes are in place to monitor and evaluate the performance and \neffectiveness of the institution against the strategy, plans and approved key performance \nindicators, which should be, where possible and appropriate, benchmarked against other \ncomparable institutions. \n4. Where the Board of Governors choose to delegate authority to the Vice Chancellor \nand President for the academic, corporate, financial, estate and human resource \nmanagement of the institution, to establish and keep under regular review the policies, \nprocedures and limits within such management functions as shall be undertaken by and \nunder the authority of the head of the institution.\n5. To ensure the es"
+        "distance": 0.9917535185813904,
+        "text": "STRATEGIC PRIORITIES\nThe following are simulated strategic priorities for Example Metropolitan University:\n1. Improve student retention to the institutional target of 90%.\n2. Increase institution-wide student satisfaction to 85%.\n3. Strengthen financial sustainability and monitor operating margins.\n4. Improve student academic support services, particularly for groups with lower retention.\n5. Expand data-informed strategic planning using institutional and programme-level performance evidence.\nDATA INTERPRETATION AND LIMITATIONS\nAll institutional performance figures in this report are synthetic.\nThe Excel workbook provides more detailed simulated school-level and programme-level evidence.\nRetention, continuation and completion rates describe different measures and should not be treated as interchangeable.\nInstitution-wide rates should not be calculated as simple averages of school-level rates without suitable population weights and consistent cohort definitions.\nObserved changes or associations between retention, satisfaction, enrolment and financial measures do not establish causal relationships.\nThe simulated institutional dataset and actual public UEL and OfS documents must be clearly distinguished in generated reports.\nEND OF SIMULATED REPORT"
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 55",
-        "page_number": 55,
+        "section": "Page 52",
+        "page_number": 52,
         "row_number": 0,
-        "distance": 1.0299409627914429,
-        "text": "Whilst not a company, the principles of section 172 of the Companies Act 2006 are being \nfollowed. Governors both individually and collectively, act in the way that they consider, in \ngood faith, would most likely promote the success of the University for the benefit of its \nmembers as a whole, and in doing so the Governors have regard (amongst other matters) to \nthe:  \n – likely consequences of any decisions in the interests of both customers and colleagues, \n – need to foster the University’s business relationships with suppliers, customers, and other \nkey stakeholders, \n – impact of the University’s operations on communities and the environment, \n – desirability of the University in maintaining a reputation for high standards of business \nconduct, and \n – the need to act fairly as between members of the University. \nThe Board of Governors consider the potential consequences of its decisions on its key \nstakeholders, taking into account a wide range of factors. The Board believes that the \nUniversity will be successful by having regard to the views and needs of its wide-ranging \nstakeholders. The University seeks to engage with stakeholders and receive feedback in a \nvariety of w"
+        "distance": 1.0665335655212402,
+        "text": "the institution against the strategy, plans and approved key performance \nindicators, which should be, where possible and appropriate, benchmarked against other \ncomparable institutions. \n4. Where the Board of Governors choose to delegate authority to the Vice Chancellor \nand President for the academic, corporate, financial, estate and human resource \nmanagement of the institution, to establish and keep under regular review the policies, \nprocedures and limits within such management functions as shall be undertaken by and \nunder the authority of the head of the institution.\n5. To ensure the establishment and monitoring of systems of control and accountability, \nincluding financial and operational controls, risk assessment, value for money \narrangements and procedures for handling internal grievances and for managing conflicts \nof interest. \n6. To establish processes to monitor and evaluate the performance and effectiveness of the \nGoverning Body itself. \n7. To conduct its business in accordance with best practice in HE corporate governance \nand with the principles of public life drawn up by the Committee on Standards in Public \nLife. \n8. To safeguard the good name and values of the institution. \n9. To appoint the Vice Chancellor and President as the head of the institution and chief \nexecutive officer, and to put in place suitable arrangements for monitoring his/her \nperformance.\n10. To appoint a Secretary to the Governing Body and to ensure that, if the person \nappointed has"
       },
       {
         "rank": 3,
@@ -195,53 +195,53 @@
         "section": "Page 55",
         "page_number": 55,
         "row_number": 0,
-        "distance": 1.0385518074035645,
-        "text": "s to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate the nature and extent of those risks and to ensure they are managed. This process \nhas been in place for the year ended 31 July 2024 and up to the date of approval of the \nfinancial statements, the key elements of which are as follows:  \n – the Board meets at least five times in the year to consider the strategic direction \nand plans of the University and to monitor performance against those plans using Key \nPerformance Indicators; \n – there is clear definition of the responsibilities of, and authority delegated to, committees \nof the Board and the executive; \n – the University’s 10-year strategic plan – Vision 2028, adopted by the Board in January \n2019, sets the framework of strategic aims and objectives against which risks are \nassessed and performance is monitored and reported;  \n – a University Risk Register which assesses key risks at institutional level, is maintained and \nis reviewed regularly by the University Executive Board and other senior staff as required;\n – all Schools and Services have risk registers, which are tested during the annual planning \nround, as well as fo"
+        "distance": 1.0688310861587524,
+        "text": "Whilst not a company, the principles of section 172 of the Companies Act 2006 are being \nfollowed. Governors both individually and collectively, act in the way that they consider, in \ngood faith, would most likely promote the success of the University for the benefit of its \nmembers as a whole, and in doing so the Governors have regard (amongst other matters) to \nthe:  \n – likely consequences of any decisions in the interests of both customers and colleagues, \n – need to foster the University’s business relationships with suppliers, customers, and other \nkey stakeholders, \n – impact of the University’s operations on communities and the environment, \n – desirability of the University in maintaining a reputation for high standards of business \nconduct, and \n – the need to act fairly as between members of the University. \nThe Board of Governors consider the potential consequences of its decisions on its key \nstakeholders, taking into account a wide range of factors. The Board believes that the \nUniversity will be successful by having regard to the views and needs of its wide-ranging \nstakeholders. The University seeks to engage with stakeholders and receive feedback in a \nvariety of ways including a range of staff and student fora/meetings, surveys, consultations, \nparticipation in external networks, alumni networks, engagement with policymakers, \nresearch partnerships and input into decision-making through committee memberships. \nDecisions made by the Board are informed by the"
       },
       {
         "rank": 4,
-        "source": "institutional_performance.txt",
-        "section": "STRATEGIC PRIORITIES",
-        "page_number": 0,
-        "row_number": 0,
-        "distance": 1.0394763946533203,
-        "text": "STRATEGIC PRIORITIES\n1. Improve student retention to 90%.\n2. Increase student satisfaction to 85%.\n3. Strengthen financial sustainability.\n4. Improve student academic support services.\n5. Expand data-informed strategic planning.\nEND OF SIMULATED REPORT"
-      },
-      {
-        "rank": 5,
-        "source": "institutional_performance.txt",
-        "section": "DOCUMENT INFORMATION",
-        "page_number": 0,
-        "row_number": 0,
-        "distance": 1.0569897890090942,
-        "text": "SIMULATED INSTITUTIONAL PERFORMANCE REPORT\nInstitution: Example Metropolitan University\nReporting Period: 2024/25\nIMPORTANT: All figures below are fictional and created\nsolely for testing the HE Strategic Intelligence prototype."
-      },
-      {
-        "rank": 6,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 41",
-        "page_number": 41,
-        "row_number": 0,
-        "distance": 1.0783883333206177,
-        "text": "the Governors have regard \n(amongst other matters) to the: \n• Likely consequences of any decisions in the \ninterests of both customers and colleagues, \n• Need to foster the University’s business \nrelationships with suppliers, customers, and \nother key stakeholders, \n• Impact of the University’s operations on \ncommunities and the environment, \n• Desirability of the University in maintaining \na reputation for high standards of business \nconduct, and \n• The need to act fairly as between members \nof the University. \nThe Board of Governors consider the potential \nconsequences of its decisions on its key \nstakeholders, taking into account a wide range of \nfactors. The Board believes that the University \nwill be successful by having regard to the views \nand needs of its wide-ranging stakeholders. The \nUniversity seeks to engage with stakeholders and \nreceive feedback in a variety of ways including \na range of staff and student fora/meetings, \nsurveys, consultations, participation in external \nnetworks, alumni networks, engagement with \npolicymakers, research partnerships and \ninput into decision-making through committee \nmemberships. \nDecisions made by the Board are informed by the \nUniv"
-      },
-      {
-        "rank": 7,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 55",
         "page_number": 55,
         "row_number": 0,
-        "distance": 1.122302770614624,
-        "text": "t \nat the end of the Annual Report. The Board has been able to balance the needs of the \nUniversity’s many stakeholders in considering this wide range of strategic matters.\nAs the governing body of the University of East London, the Board of Governors has \nresponsibility for maintaining a sound system of internal control in support of its policies, \naims and objectives. In so doing it has a responsibility to safeguard the public and other \nfunds for which it is responsible, in accordance with the duties assigned to the Board of \nGovernors in the Articles of Government and terms and conditions of funding for higher \neducation institutions with the OfS up to 31 July 2024 including its regulatory framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, \nthe risk of non-achievement of policies, aims and objectives; it can therefore only provide \nonly a reasonable and not an absolute assurance of effectiveness. It is based on an ongoing \nprocess to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate the nature and extent of those risks and to ensure they are managed. This process \nhas been in plac"
+        "distance": 1.090699553489685,
+        "text": "only a reasonable and not an absolute assurance of effectiveness. It is based on an ongoing \nprocess to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate the nature and extent of those risks and to ensure they are managed. This process \nhas been in place for the year ended 31 July 2024 and up to the date of approval of the \nfinancial statements, the key elements of which are as follows:  \n – the Board meets at least five times in the year to consider the strategic direction \nand plans of the University and to monitor performance against those plans using Key \nPerformance Indicators; \n – there is clear definition of the responsibilities of, and authority delegated to, committees \nof the Board and the executive; \n – the University’s 10-year strategic plan – Vision 2028, adopted by the Board in January \n2019, sets the framework of strategic aims and objectives against which risks are \nassessed and performance is monitored and reported;  \n – a University Risk Register which assesses key risks at institutional level, is maintained and \nis reviewed regularly by the University Executive Board and other senior staff as required;\n – all Schools and Services have risk registers, which are tested during the annual planning \nround, as well as forming part of their ongoing management processes; \n – the University Risk Register is reviewed at every meeting of the Audit and Risk Committee \nand by the Board of Governors at least three times a ye"
+      },
+      {
+        "rank": 5,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 39",
+        "page_number": 39,
+        "row_number": 0,
+        "distance": 1.106961965560913,
+        "text": "by the Office for Students.\nGovernance\nThe Articles require the University of East \nLondon to have a Board of Governors and an \nAcademic Board, each with clearly defined \nfunctions and responsibilities, to oversee and \nmanage its activities for 2024/2025. The Board \nof Governors is the University’s governing body, \nwhich is responsible for ensuring the effective \noversight and management of the institution and \nfor planning its future development. \nThe Board has primary responsibility for all the \naffairs of the institution, including setting its \ngeneral strategic direction as follows: \n1.  To set, and agree, the mission, strategic \nvision, and values of the institution, with the \nUniversity Executive Board. \n2.   To agree long-term academic and business \nplans and key performance indicators and \nensure that these meet the interests of \nstakeholders, especially staff and current and \nfuture students. \n3.   To ensure that processes are in place to \nmonitor and evaluate the performance and \neffectiveness of the institution against the \nstrategy, plans and approved key perfor-\nmance indicators, which should be, where \npossible and appropriate, benchmarked \nagainst other comparable institutions. \n4.   Where the Board of Governors choose to \ndelegate authority to the Vice-Chancellor \n& President for the academic, corporate, \nfinancial, estate and human resource \nmanagement of the institution, to establish \nand keep under regular review the policies, \nprocedures and limits within"
+      },
+      {
+        "rank": 6,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 55",
+        "page_number": 55,
+        "row_number": 0,
+        "distance": 1.1347013711929321,
+        "text": "sion-\nmaking. Other key matters considered by the Board on the appointment new members of \nthe Board and its standing committees include maintaining a reputation for diversity and \nhigh standards of business conduct. The steps taken by the University to limit the impact \nCompliance with Section 172 \nstatement\nof its operations on communities and the environment are part of the Sustainability Report \nat the end of the Annual Report. The Board has been able to balance the needs of the \nUniversity’s many stakeholders in considering this wide range of strategic matters.\nAs the governing body of the University of East London, the Board of Governors has \nresponsibility for maintaining a sound system of internal control in support of its policies, \naims and objectives. In so doing it has a responsibility to safeguard the public and other \nfunds for which it is responsible, in accordance with the duties assigned to the Board of \nGovernors in the Articles of Government and terms and conditions of funding for higher \neducation institutions with the OfS up to 31 July 2024 including its regulatory framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, \nthe risk of non-achievement of policies, aims and objectives; it can therefore only provide \nonly a reasonable and not an absolute assurance of effectiveness. It is based on an ongoing \nprocess to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate"
+      },
+      {
+        "rank": 7,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 52",
+        "page_number": 52,
+        "row_number": 0,
+        "distance": 1.1359009742736816,
+        "text": "egulated by the Office for \nStudents, together with UK Research and Innovation, which were established in January \n2018 by the Higher Education and Research Act 2017 and started operating in April 2018. \nThe University operates on three campuses, two in Stratford and one at Docklands in East \nLondon.\nGovernance\nThe Articles require the University of East London to have a Board of Governors and an \nAcademic Board, each with clearly defined functions and responsibilities, to oversee and \nmanage its activities for 2023/24. The Board of Governors is the University’s governing body, \nwhich is responsible for ensuring the effective oversight and management of the institution \nand for planning its future development. \nThe Board has primary responsibility for all the affairs of the institution, including setting its \ngeneral strategic direction as follows: \nCorporate Governance\n1. To set, and agree, the mission, strategic vision, and values of the institution, with the \nUniversity Executive Board. \n2. To agree long-term academic and business plans and key performance indicators and \nensure that these meet the interests of stakeholders, especially staff and current and \nfuture students.\n3. To ensure that processes are in place to monitor and evaluate the performance and \neffectiveness of the institution against the strategy, plans and approved key performance \nindicators, which should be, where possible and appropriate, benchmarked against other \ncomparable institutions. \n4. Where the"
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 54",
-        "page_number": 54,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 41",
+        "page_number": 41,
         "row_number": 0,
-        "distance": 1.149242639541626,
-        "text": "influence upon the development of institutional strategy, academic quality, the identification \nand planning of new developments and the shaping of the institutional ethos. Under the \nterms of the OfS regulatory framework, the Vice-Chancellor and President is the designated \nAccountable Officer of the institution and in that capacity can be summoned to appear \nbefore the Public Accounts Committee of the House of Commons. \nThe Vice-Chancellor and President is supported by the University Executive Board, which \nin 2023/24 consisted of the Provost, the Deputy Vice-Chancellor and Chief Finance Officer, \nthe Pro-Vice-Chancellor (Education and Experience), the Pro-Vice-Chancellor (Impact and \nInnovation), the Pro-Vice-Chancellor (Careers and Enterprise), the Chief Marketing Officer, \nthe Chief Student Officer, and the University Secretary. The University Executive Board \n(UEB) works together with the University Management Board on executive and operational \nmanagement. \nThe Provost is responsible for the management of the academic affairs of the University, \nwhile the professional and support services are managed by the Deputy Vice-Chancellor and \nChief Finance Officer, the Chief Marketi"
+        "distance": 1.175689697265625,
+        "text": "appointments, and reappointments to \nthe Board and Board committees to enhance \nexpertise and diversity and the ability to ensure \na range of perspectives to support decision-\nmaking. In making appointments, the Board has \nmade particular consideration of maintaining \na reputation for diversity and high standards \nof business conduct. The steps taken by the \nUniversity to limit the negative impact of its \noperations on communities and the environment \nare part of the Sustainability Report at the end \nof the Annual Report. The Board has been able \nto balance the needs of the University’s many \nstakeholders in considering this wide range of \nstrategic matters.\n81\n80\n2024–2025  ANNUAL REPORT • FINANCIAL PERFORMANCE"
       }
     ]
   },
@@ -251,7 +251,7 @@
     "expected_source_provisional": "institutional_performance.xlsx",
     "expected_section_provisional": "Student Retention",
     "label_status": "provisional",
-    "latency_seconds": 0.2717,
+    "latency_seconds": 0.2101,
     "retrieved": [
       {
         "rank": 1,
@@ -259,71 +259,71 @@
         "section": "STUDENT RETENTION",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.513418972492218,
-        "text": "STUDENT RETENTION\nOverall student retention rate: 84%.\nPrevious year retention rate: 87%.\nInstitutional retention target: 90%.\nRetention among first-year undergraduate students: 79%.\nRetention among postgraduate taught students: 91%."
+        "distance": 0.6193051934242249,
+        "text": "STUDENT RETENTION\nReporting Period: 2024/25\nSimulated institution-wide student retention rate: 84%.\nSimulated previous-year institution-wide retention rate: 87%.\nInstitutional retention target: 90%.\nSimulated first-year undergraduate retention rate: 79%.\nSimulated postgraduate taught retention rate: 91%.\nThe institution-wide and student-category indicators above are independently specified synthetic values. They are not calculated from the school-level records in the accompanying Excel workbook.\nThe Excel workbook contains undergraduate retention rates for five schools across four academic years. School-level retention comparisons and percentage-point changes should be calculated directly from those records."
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 6,
-        "distance": 0.6930443644523621,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
+        "row_number": 8,
+        "distance": 0.7147196531295776,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 7,
-        "distance": 0.6975023746490479,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
+        "row_number": 9,
+        "distance": 0.7148340940475464,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 9,
-        "distance": 0.7184411883354187,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
+        "row_number": 7,
+        "distance": 0.721491813659668,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 8,
-        "distance": 0.7190441489219666,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
+        "row_number": 4,
+        "distance": 0.7232407331466675,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 2,
-        "distance": 0.7234808206558228,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 85\nTarget: 90"
+        "row_number": 5,
+        "distance": 0.7459299564361572,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 83\nTarget: 90"
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 3,
-        "distance": 0.7260468602180481,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 82\nTarget: 90"
+        "row_number": 2,
+        "distance": 0.746796727180481,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2021/22\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 4,
-        "distance": 0.7735385894775391,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Computing\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
+        "row_number": 3,
+        "distance": 0.7487127780914307,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       }
     ]
   },
@@ -333,61 +333,61 @@
     "expected_source_provisional": "uel_annual_report_2024_25.pdf",
     "expected_section_provisional": "",
     "label_status": "provisional",
-    "latency_seconds": 0.221,
+    "latency_seconds": 0.2766,
     "retrieved": [
       {
         "rank": 1,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 25",
-        "page_number": 25,
-        "row_number": 0,
-        "distance": 0.691372811794281,
-        "text": "ape.\nUEL is now the UK’s largest, fastest mover in \nnew business growth, ranked 2nd in the UK for \nstudent start-ups, having surged from 90th in \njust a few years (HESA 2025). Even more remark-\nably, the number of UEL-backed firms still trading \nafter three years has increased by over 1,000%.\nThis achievement reflects the University’s \ncommitment to ensuring that students from all \nbackgrounds see entrepreneurship as a viable \ncareer path. Students are 24 per cent more \nlikely than peers nationally to consider starting a \nbusiness (Graduate Outcomes Survey, 2025), and \nthis is translating into sustainable growth. Since \nthe launch of Vision 2028, the number of active \nfirms has risen by more than 1,000%, with 668 \nbusinesses surviving and thriving in the latest \nfigures (HESA, 2025). \nOn average, UEL supports over 150 new \nbusinesses each year, with growth continuing  \nto accelerate even as the wider sector slows \n(HESA, 2025). \nConfidence in career prospects is 9.4 per \ncent above the sector average, showing UEL \ngraduates are equipped to lead in the future \neconomy. (National Student Survey, 2025). \nThese accolades confirm UEL’s reputation as \na new engine of inclusive enterprise"
-      },
-      {
-        "rank": 2,
-        "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 22",
         "page_number": 22,
         "row_number": 0,
-        "distance": 0.7253900766372681,
-        "text": "livering measurable results.\nUnderpinning this rise is UEL’s Careers \nGuarantee, which commits every student to work- \nrelated learning from the outset. The rise is also \nsupported by our Mental Wealth & Professional \nFitness curriculum, enhanced employer engage-\nment, and embedded enterprise opportunities. \nUEL outperformed many peer institutions in \nnarrowing graduate outcome gaps and driving \nsocial mobility.\nThis recognition underscores UEL’s growing \nreputation for turning ambition into opportunity \nand reinforces our strategic goals under Vision \n2028. It is a testament to the dedication of \nstaff, partners, and students, and reinforces our \nmission to make inclusive, high-impact careers \naccessible to all.\n43\n42\n2024–2025  ANNUAL REPORT"
+        "distance": 0.700564980506897,
+        "text": "ming opportunity across communities.\nIn July 2025, UEL was the fastest-rising university \nin London and first in England for career success, \naccording to the latest Graduate Outcomes \nSurvey data. This achievement reflects significant \nimprovements in graduate employment rates and \nprofessional progression over successive years, \nconfirming that UEL’s careers-first, practice-\nbased approach is delivering measurable results.\nUnderpinning this rise is UEL’s Careers \nGuarantee, which commits every student to work- \nrelated learning from the outset. The rise is also \nsupported by our Mental Wealth & Professional \nFitness curriculum, enhanced employer engage-\nment, and embedded enterprise opportunities. \nUEL outperformed many peer institutions in \nnarrowing graduate outcome gaps and driving \nsocial mobility.\nThis recognition underscores UEL’s growing \nreputation for turning ambition into opportunity \nand reinforces our strategic goals under Vision \n2028. It is a testament to the dedication of \nstaff, partners, and students, and reinforces our \nmission to make inclusive, high-impact careers \naccessible to all.\n43\n42\n2024–2025  ANNUAL REPORT"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 18",
         "page_number": 18,
         "row_number": 0,
-        "distance": 0.7505295276641846,
-        "text": "rt-up, and mentoring \nvia the UEL Founders Network. The Founders Network allows UEL \nstudents and graduates to share experiences, get support, and learn from \nmore experienced entrepreneurs within the University community. UEL \nstudents and graduate entrepreneurs who join the network can connect \nwith like-minded founders, celebrate business goals and learn from \nexperienced individuals.\n“BACK:ED is not just about \nhaving the best products/services \nor the most innovative ideas; it's \nabout cultivating a relentless \nfocus on nurturing results for our \nstudents, embedding a culture of \ncollaboration, and maintaining \nthe agility to adapt in an ever-\nchanging landscape”\nVonley Joseph\nUEL Student Enterprise Manager\nIn the past five years,  \nUEL has helped support\nWhat do UEL students \ndo after graduating?\nOver\n10%\nof our graduates in work are employed by \nTimes 100 companies, including Apple, \nAccenture, Clifford Chance, NHS, Civil Service \nand local government\nOver\n33%\nOur graduates deeply care \nabout their communities –\nwork in health \nprofessions or enter \nthe education sector. \n7%\nMany UEL graduates are \nentrepreneurial, with \nstarting their own \nbusinesses within a \nyear of gradu"
+        "distance": 0.7338478565216064,
+        "text": "th like-minded founders, celebrate business goals and learn from \nexperienced individuals.\n“BACK:ED is not just about \nhaving the best products/services \nor the most innovative ideas; it's \nabout cultivating a relentless \nfocus on nurturing results for our \nstudents, embedding a culture of \ncollaboration, and maintaining \nthe agility to adapt in an ever-\nchanging landscape”\nVonley Joseph\nUEL Student Enterprise Manager\nIn the past five years,  \nUEL has helped support\nWhat do UEL students \ndo after graduating?\nOver\n10%\nof our graduates in work are employed by \nTimes 100 companies, including Apple, \nAccenture, Clifford Chance, NHS, Civil Service \nand local government\nOver\n33%\nOur graduates deeply care \nabout their communities –\nwork in health \nprofessions or enter \nthe education sector. \n7%\nMany UEL graduates are \nentrepreneurial, with \nstarting their own \nbusinesses within a \nyear of graduating.\n543 \n£6.25 \nmillion\nnew student start-ups\n jobs.\nThe turnover of UEL’s active \ngraduate start-ups in 2022/23 \nwas estimated at over\nContributing to a Sustainable 5.0 Economy\n35\nAnnual Report 23/2434"
       },
       {
-        "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 17",
-        "page_number": 17,
-        "row_number": 0,
-        "distance": 0.7614243626594543,
-        "text": "“The 2024 NSS results reflect \nthe tangible progress we are \nmaking in preparing our students \nfor future opportunities. This \nachievement underscores UEL ’s \nstrategic commitment to delivering \na transformative, careers-focused \neducational experience. Our \nstrategy, grounded in inclusivity and \ninnovation, is designed to ensure \nthat UEL remains a future-ready \ninstitution.” \nProfessor Amanda Broderick \nVice-Chancellor and President\nBuilding a Careers-First \nUniversity\nUEL continued to progress towards its ambition of becoming the UK’s leading \ncareers-first university through the strategic implementation of innovative \ncurriculum and extracurricular programmes. \nIn 2024, the University launched our Careers Guarantee, a comprehensive \ncommitment to ensure that students transition smoothly from education to \nemployment. To ensure our students are ready for the workforce, we provide them \nwith real-world experience, including resources such as work placements, networking \nopportunities, and 18 months of extended careers support after graduation. \nWe also launched our Graduate Success Centre. This is a dedicated service aimed at \ncontinuing our relationship with students and providi"
-      },
-      {
-        "rank": 5,
+        "rank": 3,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 25",
         "page_number": 25,
         "row_number": 0,
-        "distance": 0.76450514793396,
-        "text": "A New Engine  \nof  Inclusive  \nEnterprise Success\nCareers are at the heart of the UEL’s mission, \nwith enterprise and entrepreneurship embedded \nas powerful routes into employment. This \ncareers-first approach has driven a transforma-\ntion in graduate outcomes while positioning UEL \nas an innovator in inclusive enterprise. \nUEL also delivers a range of initiatives designed \nto help students and graduates turn ideas \ninto thriving enterprises. The Start-Up School \noffers a series of interactive workshops \ncovering the fundamentals of launching and \ngrowing a business, while the UEL Founders’ \nNetwork provides mentoring, collaboration and \npeer support. Through the network, aspiring \nentrepreneurs can connect with like-minded \nfounders, gain insights from experienced \nbusiness leaders, and celebrate milestones \ntogether. It’s a community that empowers UEL \nstudents and alumni to share experiences, access \nguidance and build the confidence to succeed in \nan ever-evolving enterprise landscape.\nUEL is now the UK’s largest, fastest mover in \nnew business growth, ranked 2nd in the UK for \nstudent start-ups, having surged from 90th in \njust a few years (HESA 2025). Even more remark-\nably,"
+        "distance": 0.7570739984512329,
+        "text": "A New Engine  \nof  Inclusive  \nEnterprise Success\nCareers are at the heart of the UEL’s mission, \nwith enterprise and entrepreneurship embedded \nas powerful routes into employment. This \ncareers-first approach has driven a transforma-\ntion in graduate outcomes while positioning UEL \nas an innovator in inclusive enterprise. \nUEL also delivers a range of initiatives designed \nto help students and graduates turn ideas \ninto thriving enterprises. The Start-Up School \noffers a series of interactive workshops \ncovering the fundamentals of launching and \ngrowing a business, while the UEL Founders’ \nNetwork provides mentoring, collaboration and \npeer support. Through the network, aspiring \nentrepreneurs can connect with like-minded \nfounders, gain insights from experienced \nbusiness leaders, and celebrate milestones \ntogether. It’s a community that empowers UEL \nstudents and alumni to share experiences, access \nguidance and build the confidence to succeed in \nan ever-evolving enterprise landscape.\nUEL is now the UK’s largest, fastest mover in \nnew business growth, ranked 2nd in the UK for \nstudent start-ups, having surged from 90th in \njust a few years (HESA 2025). Even more remark-\nably, the number of UEL-backed firms still trading \nafter three years has increased by over 1,000%.\nThis achievement reflects the University’s \ncommitment to ensuring that students from all \nbackgrounds see entrepreneurship as a viable \ncareer path. Students are 24 per cent more \nlikely than peers nationa"
+      },
+      {
+        "rank": 4,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 23",
+        "page_number": 23,
+        "row_number": 0,
+        "distance": 0.7994281649589539,
+        "text": "nce.\nWithin London, UEL secured first-place rankings \nfor key measures including teaching on my \ncourse, learning opportunities, and assessment \nand feedback. Nationally, the University placed \nseventh out of 119 institutions for overall \npositivity—affirming its mission to be careers-\nfirst and student-ready.\nThese achievements reflected the collective \neffort of academic and professional services \nstaff working in partnership with students to \ncreate an inclusive, industry-connected learning \nenvironment. Under Vision 2028, the University \ncontinued to invest in teaching innovation, \nexpanded work-based learning and enhanced \nwellbeing and support services—strengthening \nits reputation as a leader in student engagement \nand success.\nBeyond Football:  \nTurning Passion into Purpose\nUEL achieves multiple firsts in London in NSS\n“UEL taught me that \nsuccess is never achieved \nalone — it’s built through \ncommunity, opportunity, \nand the courage to grow.”\n“This year’s National \nStudent Survey results \nare a powerful reflection \nof our students’ ambition \nand the strength of our \ninclusive careers-first \napproach to education. \nThese results are \na testament to the \ndedication of our staff and \nthe partnership we have \nwith our students.”\nDANIEL JINADU, UEL GRADUATE\nPROFESSOR AMANDA BRODERICK, \nVICE-CHANCELLOR & PRESIDENT OF  \nTHE UNIVERSITY OF EAST LONDON\n45\n44\n2024–2025  ANNUAL REPORT"
+      },
+      {
+        "rank": 5,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 20",
+        "page_number": 20,
+        "row_number": 0,
+        "distance": 0.8269292116165161,
+        "text": "Graduate Success,  \nTransformed\nThe UEL Careers Guarantee is our institutional \npromise to every student: that their education \nwill lead to opportunity, employability and impact. \nIt underpins our mission to be the UK’s leading \ncareers-first university, ensuring every learner \ngains the skills, experience and support needed \nto thrive in a fast-changing world.\nAcross our programmes, practice-based learning \nis embedded from day one. Students engage \nwith live projects, professional placements and \nenterprise experiences, applying theory to \nreal-world challenges. Our industry-standard \nfacilities, close employer partnerships and location \nin London’s innovation corridor give students \nunrivalled access to professional networks.\nThe results speak for themselves. In the 2025 \nGraduate Outcomes Survey, UEL achieved a 10.5 \nper cent rise in highly skilled employment—the \nlargest increase in England—and was named \nAssociation of Graduate Careers Advisory \nServices University of the Year for Employability. \nIn the 2025 National Student Survey, students \nrated UEL six points above the sector average \nfor placements and 16 points higher for \nintegrating work experience with teaching.\nUEL also ranked 2nd in the UK for graduate \nstart-ups, with over 1,000 per cent growth for \nthe number of graduate businesses surviving \nbeyond three years (HESA 2025). \nThe University of East \nLondon is:\n• Training 1 in 3 childhood \nand youth studies \nstudents in London\n• Training 1 in 4 sports \nexerc"
       },
       {
         "rank": 6,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 22",
-        "page_number": 22,
+        "section": "Page 2",
+        "page_number": 2,
         "row_number": 0,
-        "distance": 0.775053858757019,
-        "text": "nationally \nfor Value-Added, a measure of how well students \nexceed expectations based on entry qualifica-\ntions. We also secured high rankings in Satisfied \nwith Assessment (13th) and Satisfied with \nTeaching (29th). \nThis achievement is more than a number — it \nunderscores the effectiveness of our Vision \n2028 strategy, the dedication of our staff \nand students, and our bold commitment to \nbeing a careers-first, inclusive, and impact-led \nuniversity. As a top six university in London and \na rising national voice, we remain focused on \ncontinuous improvement, sustainable growth and \ntransforming opportunity across communities.\nIn July 2025, UEL was the fastest-rising university \nin London and first in England for career success, \naccording to the latest Graduate Outcomes \nSurvey data. This achievement reflects significant \nimprovements in graduate employment rates and \nprofessional progression over successive years, \nconfirming that UEL’s careers-first, practice-\nbased approach is delivering measurable results.\nUnderpinning this rise is UEL’s Careers \nGuarantee, which commits every student to work- \nrelated learning from the outset. The rise is also \nsupported by our Mental Wealt"
+        "distance": 0.8597325682640076,
+        "text": "UEL celebrates \na year of  health, \ngrowth and  \nrecognition\nIn a year marked by bold innovation, community \nconnections and national recognition, the \nUniversity of East London strengthened its \nposition as the UK’s leading careers-first university \nand a pioneer in reducing health inequalities. \nUniversity of the Year 2025  \nfor Teaching Quality\n2nd in London and 4th in England  \nfor Overall Positivity\nFastest-rising university in England  \nfor graduate employability\nUniversity of the Year 2025 for Employability\nUEL breaks into top 40 in  \nGuardian University Guide 2026\nFinalist for University of the Year and \nBusiness School of the Year 2025\nTHE TIMES AND SUNDAY TIMES GOOD UNIVERSITY GUIDE\nNATIONAL STUDENT SURVEY 2025\nGRADUATE OUTCOMES SURVEY 2025\nASSOCIATION OF GRADUATE CAREERS ADVISORY SERVICES\nTHE TIMES HIGHER EDUCATION AWARDS\n2\n3\n2024–2025  ANNUAL REPORT"
       },
       {
         "rank": 7,
@@ -395,17 +395,17 @@
         "section": "Page 17",
         "page_number": 17,
         "row_number": 0,
-        "distance": 0.7942788600921631,
-        "text": "a leader in preparing our students for the fast-changing world of work \nthrough our multi-award-winning Mental Wealth and Professional Fitness programme, \nembedded into every course, which equips students with crucial skills such as \nemotional intelligence, digital proficiency, and cognitive resilience. UEL students also \nhave access to Career Passports, which track the mastery of industry-recognised \nskills validated by leaders such as Microsoft and Amazon. \nUEL’s data-driven approach to careers begins before students even attend their \nfirst classes. Through pre-enrolment support and careers registration, we can tailor \ninterventions from day one, ensuring that students hit the ground running. Outside of \nthe classroom, UEL offers our students co-curricular and extra-curricular activities \nthat empower them to take control of their own development. These include career \ndevelopment planning, skills development, volunteering, internships, mentoring, \nstart-up support, one-to-one coaching, temp work, and more. \nUEL’s combination of career support and development and advanced learning \ntechnologies has helped the University place in the top 10 per cent in the sector for \nimprovemen"
+        "distance": 0.8619245290756226,
+        "text": "s registration, we can tailor \ninterventions from day one, ensuring that students hit the ground running. Outside of \nthe classroom, UEL offers our students co-curricular and extra-curricular activities \nthat empower them to take control of their own development. These include career \ndevelopment planning, skills development, volunteering, internships, mentoring, \nstart-up support, one-to-one coaching, temp work, and more. \nUEL’s combination of career support and development and advanced learning \ntechnologies has helped the University place in the top 10 per cent in the sector for \nimprovement in graduate employment (OfS).\nContributing to a Sustainable 5.0 Economy\n32 33\nAnnual Report 23/24"
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 9",
-        "page_number": 9,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 18",
+        "page_number": 18,
         "row_number": 0,
-        "distance": 0.801531195640564,
-        "text": "nancial position. Since the commencement \nof Vision 2028, UEL has moved from risk to \nstrength, joining a small group of debt-free \nuniversities, achieving sustainable growth and \nthe headroom to invest. That stewardship \nallows us to use resources the way we use \nideas: to close gaps, not widen them.\nDelivering over 17% of all service sector \nexports for Newham and Hackney combined \n(ONS), with over £1.2billion in UK annual \noutput generated and supporting over \n13,000 jobs – while directly employing more \npeople than other major local organisations \nWest Ham United FC and London City \nAirport combined – UEL is both an economic \npowerhouse and global export leader.\nThe year ahead will be more ambitious still. \nWe will complete a refresh of our Mental \nWealth and Professional Fitness curriculum, \nscale practice-based education across \nall programmes and extend our Careers \nGuarantee so every student benefits from high \nquality placements or enterprise experiences \naligned to growth sectors. We will deepen \nglobal partnerships that open mobility, \nresearch and market-entry routes for our \ngraduates. We will progress our “Investing \nin our Future” programme and our net zero \npathway,"
+        "distance": 0.8716984391212463,
+        "text": "of graduates progressed to employment, \nfurther study or other positive outcomes  \n(data reflective of 2021/22 graduates)\n92%\nUEL works with more than \n2500\nactive employer \npartners, an \nincrease of more \nthan 830%\n since 2018.\nThe Mental Wealth and \nProfessional Fitness \ncurriculum earned an \n88%\nsatisfaction rate from \nstudents in 2023/24\nFostering a Strong \nEntrepreneurial Culture\nThe University has a deeply embedded culture of entrepreneurship, \nevidenced by our being ranked 4th in the UK for graduate start-ups and \n3rd for social enterprises (HESA). \nBACK:ED, the University of East London’s flagship enterprise programme, \nsupports students and recent graduates to test, start and accelerate \ntheir business ideas. Those who participate in the programme benefit \nfrom tailored business support, up to £750 in grant funding, networking, \nand mentoring opportunities.\nOther programmes offered by UEL include Start Up School, a series of \nworkshops teaching the fundamentals of business start-up, and mentoring \nvia the UEL Founders Network. The Founders Network allows UEL \nstudents and graduates to share experiences, get support, and learn from \nmore experienced entrepreneurs within the University community. UEL \nstudents and graduate entrepreneurs who join the network can connect \nwith like-minded founders, celebrate business goals and learn from \nexperienced individuals.\n“BACK:ED is not just about \nhaving the best products/services \nor the most innovative ideas; it's \nabout cult"
       }
     ]
   },
@@ -415,52 +415,52 @@
     "expected_source_provisional": "uel_annual_report_2024_25.pdf",
     "expected_section_provisional": "",
     "label_status": "provisional",
-    "latency_seconds": 0.2462,
+    "latency_seconds": 0.3078,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 55",
-        "page_number": 55,
-        "row_number": 0,
-        "distance": 0.9123799800872803,
-        "text": "t \nat the end of the Annual Report. The Board has been able to balance the needs of the \nUniversity’s many stakeholders in considering this wide range of strategic matters.\nAs the governing body of the University of East London, the Board of Governors has \nresponsibility for maintaining a sound system of internal control in support of its policies, \naims and objectives. In so doing it has a responsibility to safeguard the public and other \nfunds for which it is responsible, in accordance with the duties assigned to the Board of \nGovernors in the Articles of Government and terms and conditions of funding for higher \neducation institutions with the OfS up to 31 July 2024 including its regulatory framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, \nthe risk of non-achievement of policies, aims and objectives; it can therefore only provide \nonly a reasonable and not an absolute assurance of effectiveness. It is based on an ongoing \nprocess to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate the nature and extent of those risks and to ensure they are managed. This process \nhas been in plac"
-      },
-      {
-        "rank": 2,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 42",
         "page_number": 42,
         "row_number": 0,
-        "distance": 0.9206910729408264,
-        "text": "Statement on internal control by the  \nBoard of Governors \nAs the governing body of the University of East London, the Board of Governors has responsibility \nfor maintaining a sound system of internal control in support of its policies, aims and objectives. In \nso doing it has a responsibility to safeguard the public and other funds for which it is responsible, in \naccordance with the duties assigned to the Board of Governors in the Articles of Government and \nthe OfS’ Terms and Conditions of Funding for 2024/2025 and its Regulatory Framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, the risk \nof non-achievement of policies, aims and objectives; it can therefore provide only a reasonable and \nnot an absolute assurance of effectiveness. It is based on an ongoing process to identify the principal \nrisks to the delivery of our policies, aims and objectives, to evaluate the nature and extent of those \nrisks and to ensure they are managed. This process has been in place for the year ended 31 July 2025 \nand up to the date of approval of the financial statements, and the key elements of it are as follows: \n• The Board meets at least five"
+        "distance": 0.9967424869537354,
+        "text": "Statement on internal control by the  \nBoard of Governors \nAs the governing body of the University of East London, the Board of Governors has responsibility \nfor maintaining a sound system of internal control in support of its policies, aims and objectives. In \nso doing it has a responsibility to safeguard the public and other funds for which it is responsible, in \naccordance with the duties assigned to the Board of Governors in the Articles of Government and \nthe OfS’ Terms and Conditions of Funding for 2024/2025 and its Regulatory Framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, the risk \nof non-achievement of policies, aims and objectives; it can therefore provide only a reasonable and \nnot an absolute assurance of effectiveness. It is based on an ongoing process to identify the principal \nrisks to the delivery of our policies, aims and objectives, to evaluate the nature and extent of those \nrisks and to ensure they are managed. This process has been in place for the year ended 31 July 2025 \nand up to the date of approval of the financial statements, and the key elements of it are as follows: \n• The Board meets at least five times in the year to consider the strategic direction and plans \nof the University and to monitor performance against those plans using key performance \nindicators; \n• There is clear definition of the responsibilities of, and authority delegated to, committees of \nthe Board and the executive; \n• Th"
       },
       {
-        "rank": 3,
+        "rank": 2,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 32",
         "page_number": 32,
         "row_number": 0,
-        "distance": 1.0078450441360474,
-        "text": "holding a person in slavery, servitude, \nforced or compulsory labour, or facilitating \ntheir travel with the intention of exploiting them \nshortly thereafter. \nUEL’s Business  \nUEL is an exempt charity under the terms \nof the Charities Act 2011, with the Office for \nStudents (OfS) acting as the Principal Regulator. \nOur charitable objectives focus on the delivery \nof education and research. As a charity, the \nUniversity must operate for the public benefit. \nWe are a UK-based university providing \neducational services to UK and international \nstudents and carrying out research activities. \nWe partner with UK and internationally based \nacademic institutions and educational providers \nwho are able to deliver UEL courses and their \nown. In addition, we partner with international \nstudent recruitment agents around the world.  \nUEL has five academic Schools and four \nresearch institutes which are supported by \nthe Office for Institutional Equity (OIE) and by \na range of professional services departments, \nincluding Student Services, External Relations, \nProcurement, Finance, People & Culture, Estates, \nInformation Technology, and Compliance, \nGovernance & Legal Services. \n \nWe have 1,55"
+        "distance": 1.028817892074585,
+        "text": "ncipal Regulator. \nOur charitable objectives focus on the delivery \nof education and research. As a charity, the \nUniversity must operate for the public benefit. \nWe are a UK-based university providing \neducational services to UK and international \nstudents and carrying out research activities. \nWe partner with UK and internationally based \nacademic institutions and educational providers \nwho are able to deliver UEL courses and their \nown. In addition, we partner with international \nstudent recruitment agents around the world.  \nUEL has five academic Schools and four \nresearch institutes which are supported by \nthe Office for Institutional Equity (OIE) and by \na range of professional services departments, \nincluding Student Services, External Relations, \nProcurement, Finance, People & Culture, Estates, \nInformation Technology, and Compliance, \nGovernance & Legal Services. \n \nWe have 1,551 employees and over 42,000 \nstudents, with 21,876 studying on campus \nand 20,186 studying with UK or international \npartners. We have an annual turnover of over \n£290 million (2024/2025). \n \n63\n62\n2024–2025  ANNUAL REPORT • FINANCIAL PERFORMANCE"
+      },
+      {
+        "rank": 3,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 55",
+        "page_number": 55,
+        "row_number": 0,
+        "distance": 1.058427333831787,
+        "text": "sion-\nmaking. Other key matters considered by the Board on the appointment new members of \nthe Board and its standing committees include maintaining a reputation for diversity and \nhigh standards of business conduct. The steps taken by the University to limit the impact \nCompliance with Section 172 \nstatement\nof its operations on communities and the environment are part of the Sustainability Report \nat the end of the Annual Report. The Board has been able to balance the needs of the \nUniversity’s many stakeholders in considering this wide range of strategic matters.\nAs the governing body of the University of East London, the Board of Governors has \nresponsibility for maintaining a sound system of internal control in support of its policies, \naims and objectives. In so doing it has a responsibility to safeguard the public and other \nfunds for which it is responsible, in accordance with the duties assigned to the Board of \nGovernors in the Articles of Government and terms and conditions of funding for higher \neducation institutions with the OfS up to 31 July 2024 including its regulatory framework. \nThe system of internal control is designed to understand and manage, rather than eliminate, \nthe risk of non-achievement of policies, aims and objectives; it can therefore only provide \nonly a reasonable and not an absolute assurance of effectiveness. It is based on an ongoing \nprocess to identify the principal risks to the delivery of our policies, aims and objectives, to \nevaluate"
       },
       {
         "rank": 4,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 41",
-        "page_number": 41,
-        "row_number": 0,
-        "distance": 1.0239582061767578,
-        "text": "egulatory framework \nand any other conditions which the OfS \nmay from time to time prescribe; \n• Ensure that funds from the Department \nfor Education are used only for the \npurposes for which they have been given \nand in accordance with the terms and \nconditions of the organisation; \n• Ensure that there are appropriate \nfinancial and management controls in \nplace to safeguard public funds and funds \nfrom other sources; \n• Safeguard the assets of the University of \nEast London and to prevent and detect \nfraud; and \n• Secure the economical, efficient, and \neffective management of the University of \nEast London’s resources and expenditure.\nCompliance with  \nSection 172 statement\nWhilst not a company, the principles of section \n172 of the Companies Act 2006 are being \nfollowed. Governors both individually and collec-\ntively, act in the way that they consider, in good \nfaith, would most likely promote the success of \nthe University for the benefit of its members as a \nwhole, and in doing so the Governors have regard \n(amongst other matters) to the: \n• Likely consequences of any decisions in the \ninterests of both customers and colleagues, \n• Need to foster the University’s business \nrel"
-      },
-      {
-        "rank": 5,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 45",
         "page_number": 45,
         "row_number": 0,
-        "distance": 1.053118109703064,
-        "text": "employed staff and agencies \non approved frameworks which are audited to provide assurance that pre-employment \nclearance has been obtained for agency staff;\n – implements a range of controls to protect staff from poor treatment and/or exploitation, \nwhich comply with all respective laws and regulations. These include provision of fair pay \nrates, London Living Wages, fair Terms and Conditions of employment and access to \ntraining and development opportunities;\n – purchases most products from UK or EU based firms, who may also be required to comply \nwith the requirements of the UK Modern Slavery Act (2015) or similar legislation in other \nEU states;\n – UEL purchase extensively through framework agreements administered by sector \npurchasing consortia, such as the London Universities Purchasing Consortium (LUPC) \nwhich accounted for 20% of the controllable spend (which excludes staff spend).  LUPC \nhas taken a leading role in identifying risks of human rights abuse within supply chains and \nbuilding appropriate clauses into supplier agreements. UEL will continue to work closely \nwith the LUPC and commend their decision to employ a research associate to further \ndevelop supply chain m"
+        "distance": 1.0843017101287842,
+        "text": "rsity strives to build a better, more sustainable world.  As \npart of our Vision 2028 goals, we are expanding research that contributes to the Sustainable \nDevelopment Goals (SDGs) of the United Nations.   \nTo identify and mitigate the risks of modern slavery and human trafficking within our \nbusiness operations and the supply chain UEL:\n – undertakes appropriate pre‐employment checks on directly employed staff and agencies \non approved frameworks which are audited to provide assurance that pre-employment \nclearance has been obtained for agency staff;\n – implements a range of controls to protect staff from poor treatment and/or exploitation, \nwhich comply with all respective laws and regulations. These include provision of fair pay \nrates, London Living Wages, fair Terms and Conditions of employment and access to \ntraining and development opportunities;\n – purchases most products from UK or EU based firms, who may also be required to comply \nwith the requirements of the UK Modern Slavery Act (2015) or similar legislation in other \nEU states;\n – UEL purchase extensively through framework agreements administered by sector \npurchasing consortia, such as the London Universities Purchasing Consortium (LUPC) \nwhich accounted for 20% of the controllable spend (which excludes staff spend).  LUPC \nhas taken a leading role in identifying risks of human rights abuse within supply chains and \nbuilding appropriate clauses into supplier agreements. UEL will continue to work closely \nwith t"
+      },
+      {
+        "rank": 5,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 40",
+        "page_number": 40,
+        "row_number": 0,
+        "distance": 1.1057828664779663,
+        "text": "The Board has a majority of independent \nmembers and includes the Vice-Chancellor \n& President, up to two teaching members \nof staff nominated by the Academic Board, \none co-opted member of the professional \nsupport staff and two co-opted students - \nthe President of the UEL Students’ Union \nand one elected student governor. The \nVice-Chancellor & President and the staff \nmembers of the Board are paid employees \nof the University of East London, but no \nmember of the Board receives any reimburse-\nment for the work they do as a Governor.  \nThe Board of Governors meets at least \nfive times each academic year and holds \ntwo annual ‘Development Days’, at which it \ndiscusses strategy.\nIn order to operate more transparently and \nefficiently, the Board revised its Articles and \nInstrument of Government and approved a \nset of internal bylaws in July 2022. They will \nbe subject to regular review and updating. \nThe Board publishes its minutes on the \nwebsite to promote transparency in how it \ncarries out its responsibilities. The Board has \nagreed a Policy on Public Interest Disclosure, \nwhich is also published on the University’s \nwebsite. The University maintains a Register \nof Interests of members of the Board and \nmembers of the University Executive Board \nand other senior managers, which may be \nconsulted by arrangement with the University \nSecretary, who is the Clerk to the Board. The \nClerk provides independent advice on matters \nof governance to Board members and the \nUniversit"
       },
       {
         "rank": 6,
@@ -468,26 +468,26 @@
         "section": "Page 54",
         "page_number": 54,
         "row_number": 0,
-        "distance": 1.0603845119476318,
-        "text": "s to continue \nin operation for the foreseeable future. The going concern basis is appropriate for the \npreparation of the financial statements. \nThe Board of Governors has taken reasonable steps to:\n – ensure that funds from the Office for Students (OfS) are used only for the purposes for \nwhich they have been given and in accordance with the OfS terms and conditions, and \nthe regulatory framework and any other conditions which the OfS may from time to time \nprescribe; \n – ensure that funds from the Education and Skills Funding Agency are used only for the \npurposes for which they have been given and in accordance with the terms and conditions \nof the organisation; \n – ensure that there are appropriate financial and management controls in place to \nsafeguard public funds and funds from other sources; \n – safeguard the assets of the University of East London and to prevent and detect fraud; \nand \n – secure the economical, efficient, and effective management of the University of East \nLondon’s resources and expenditure.\nCorporate Governance\n106 107\nAnnual Report 23/24"
+        "distance": 1.1085165739059448,
+        "text": "nd applied consistently; \n – judgements and estimates are made that are reasonable and prudent; \n – applicable accounting standards have been followed; and \n – financial statements are prepared on a going concern basis unless it is inappropriate to \npresume that the University of East London will continue in operation.  \nThe Board of Governors is satisfied that the University has adequate resources to continue \nin operation for the foreseeable future. The going concern basis is appropriate for the \npreparation of the financial statements. \nThe Board of Governors has taken reasonable steps to:\n – ensure that funds from the Office for Students (OfS) are used only for the purposes for \nwhich they have been given and in accordance with the OfS terms and conditions, and \nthe regulatory framework and any other conditions which the OfS may from time to time \nprescribe; \n – ensure that funds from the Education and Skills Funding Agency are used only for the \npurposes for which they have been given and in accordance with the terms and conditions \nof the organisation; \n – ensure that there are appropriate financial and management controls in place to \nsafeguard public funds and funds from other sources; \n – safeguard the assets of the University of East London and to prevent and detect fraud; \nand \n – secure the economical, efficient, and effective management of the University of East \nLondon’s resources and expenditure.\nCorporate Governance\n106 107\nAnnual Report 23/24"
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 42",
-        "page_number": 42,
+        "section": "Page 7",
+        "page_number": 7,
         "row_number": 0,
-        "distance": 1.085042119026184,
-        "text": "ar.\nThe University’s system of internal financial control is based on the following: \n• Comprehensive financial regulations and schedule of delegation, detailing financial controls and \nprocedures, approved annually by the Audit and Risk Committee and Board of Governors; \n• Detailed annual income, expenditure and capital budgets and cash flow forecasts, involving variance \nreporting and updates of forecast outturns; \n• Clearly defined and formalised requirements for the approval and control of expenditure, with \ninvestment decisions involving capital or revenue expenditure being subject to appropriate levels of \nappraisal and review as approved by the Board of Governors. \nThe review by the Board of the effectiveness of the system of internal control is informed by the work of \nthe internal auditors, KPMG. They submit regular reports on the adequacy and effectiveness of the system \nof internal controls, together with recommendations for improvement. Our review of the effectiveness of \nthe system of internal control is also informed by the work of the executive managers within the University, \nwho have responsibility for the development and maintenance of the internal control framewo"
+        "distance": 1.119590163230896,
+        "text": "Message from the \nChair of the Board \nof Governors \nIt is a privilege to introduce this year’s Annual \nReport as Chair of the Board of Governors. \nGovernance at the University of East London \nbegins with purpose: to transform lives by \npreparing inclusive talent for the opportuni-\nties of the future while addressing health and \neconomic inequalities. Over the past year, \nthe Board has seen that mission delivered \nwith clarity, courage and measurable impact.\nToday, UEL contributes more than £1 billion \nannually to the UK economy, placing the \nUniversity among the nation’s leading civic \ninstitutions. Without this contribution, the \nimpact on our region would be stark. To \nillustrate the scale, the total estimated\neconomic loss - when divided across all\nhouseholds in Newham, London’s most\npopulous inner borough - would amount\nto nearly £5,000 per household each year.\nCombined with the loss of around 4,000\njobs and £7.7 million in local enterprise,\ndemonstrating how UEL stands as a \nnational exemplar of resilience, innovation \nand evidence-based impact.\nThe Board’s role is to ensure that ambition \nis matched by stewardship. Sustainable \ngrowth with purpose – integral to our \nVision 2028 strategy - continues to deliver \nsector-leading, diversified revenue growth \nwhile maintaining a robust balance sheet, \npositioning UEL within a small group of \nuniversities operating without debt. This \nfiscal strength carries moral weight: it \nenables targeted investment in student \nsupport, re"
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 56",
-        "page_number": 56,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 41",
+        "page_number": 41,
         "row_number": 0,
-        "distance": 1.0990984439849854,
-        "text": "n Funding Council for England (HEFCE) Accountability and \nAudit Code of Practice (as adopted by the OfS) and submit regular reports on the adequacy \nand effectiveness of the system of internal controls, together with recommendations \nfor improvement. Our review of the effectiveness of the system of internal control is \nalso informed by the work of the executive managers within the University, who have \nresponsibility for the development and maintenance of the internal control framework and \nby comments made by the external auditors in their management letter and other reports.\nSteve Armstrong\nChair, Board of Governors \nUniversity of East London\n28 November 2024\nProfessor Amanda Broderick\nVice-Chancellor & President \n28 November 2024\nWe have audited the financial statements of the University of East London (the ‘University‘) \nand its two wholly owned subsidiaries (the ‘group’) for the year ended 31 July 2024 which \ncomprise the consolidated statements of comprehensive income, the consolidated and \nUniversity statement of changes in reserves, the consolidated and University balance sheets, \nthe consolidated statement of cash flows, the principal accounting policies and the notes to"
+        "distance": 1.1440460681915283,
+        "text": "here are appropriate \nfinancial and management controls in \nplace to safeguard public funds and funds \nfrom other sources; \n• Safeguard the assets of the University of \nEast London and to prevent and detect \nfraud; and \n• Secure the economical, efficient, and \neffective management of the University of \nEast London’s resources and expenditure.\nCompliance with  \nSection 172 statement\nWhilst not a company, the principles of section \n172 of the Companies Act 2006 are being \nfollowed. Governors both individually and collec-\ntively, act in the way that they consider, in good \nfaith, would most likely promote the success of \nthe University for the benefit of its members as a \nwhole, and in doing so the Governors have regard \n(amongst other matters) to the: \n• Likely consequences of any decisions in the \ninterests of both customers and colleagues, \n• Need to foster the University’s business \nrelationships with suppliers, customers, and \nother key stakeholders, \n• Impact of the University’s operations on \ncommunities and the environment, \n• Desirability of the University in maintaining \na reputation for high standards of business \nconduct, and \n• The need to act fairly as between members \nof the University. \nThe Board of Governors consider the potential \nconsequences of its decisions on its key \nstakeholders, taking into account a wide range of \nfactors. The Board believes that the University \nwill be successful by having regard to the views \nand needs of its wide-ranging stakeholders"
       }
     ]
   },
@@ -497,7 +497,7 @@
     "expected_source_provisional": "uel_annual_report_2023_24.pdf",
     "expected_section_provisional": "",
     "label_status": "provisional",
-    "latency_seconds": 0.244,
+    "latency_seconds": 0.2103,
     "retrieved": [
       {
         "rank": 1,
@@ -505,8 +505,8 @@
         "section": "Page 41",
         "page_number": 41,
         "row_number": 0,
-        "distance": 0.7591536045074463,
-        "text": "028's goals, by prioritising \nenvironmental and financial sustainability in an increasingly complex higher \neducation landscape. \nTogether, we march forward into the second phase of Vision 2028. We \nwelcome all that wish to join us.\n81\nAnnual Report 23/2480"
+        "distance": 1.0137429237365723,
+        "text": "Looking to the \nfuture with four \nnew strategies\nVision 2028 is driven by four focused strategies. They are all guided by the \nfour institutional priorities we have discussed in this report: promoting a \nsustainable 5.0 economy, advancing social justice, enhancing health gain \nand wellness, and serving as a global and local anchor. \nThe Education and Experience strategy charts a course for a seamless \nand truly inclusive experience that empowers UEL students to succeed. \nThe Careers and Enterprise strategy lays out our plans for industry \npartnerships and careers support that equip students with the skills \nand competencies needed to thrive in a constantly changing modern \nworkforce.  \nThe Impact and Innovation strategy will build our research capacity \nand enhance the real-world impact of the pioneering research work \nundertaken by UEL academics and postgraduate researchers, while \nour Sustainable Growth and Diversification strategy underwrites \nour continued progress towards Vision 2028's goals, by prioritising \nenvironmental and financial sustainability in an increasingly complex higher \neducation landscape. \nTogether, we march forward into the second phase of Vision 2028. We \nwelcome all that wish to join us.\n81\nAnnual Report 23/2480"
       },
       {
         "rank": 2,
@@ -514,47 +514,11 @@
         "section": "Page 3",
         "page_number": 3,
         "row_number": 0,
-        "distance": 0.8449289202690125,
-        "text": "success.\n“Vision 2028 is \ntransforming the \nUniversity of East \nLondon into a truly global \ncareers-first university. \nThe milestones we’ve \nachieved this year \ncontinue to demonstrate \nhow Vision 2028 turns \nambition into action \n— and ensures our \ngraduates are ready to \nshape a more connected, \nequitable and sustainable \nfuture.”\nPROFESSOR AMANDA BRODERICK, \nVICE-CHANCELLOR & PRESIDENT OF \nTHE UNIVERSITY OF EAST LONDON\n5\n4\n2024–2025  ANNUAL REPORT"
+        "distance": 1.0508726835250854,
+        "text": "the sector. For the first time, UEL \nentered the top 40 in the Guardian University \nGuide league table, a journey described as \na “meteoric ascent”, and was a finalist for \nUniversity of the Year and Business School \nof the Year at the prestigious Times Higher \nEducation Awards. Alongside sustainability \nmilestones and community-focused events \nsuch as After Dark and the Sustainable Cities \nFestival, we invested in research and practice \ncentres that connect learners to real-world \nimpact.\nTogether, our University’s resilience, \ncreativity and ambition continued to shape \na fairer, greener and healthier future - \ndemonstrating how UEL lifts potential into \npurpose, and purpose into lifelong success.\n“Vision 2028 is \ntransforming the \nUniversity of East \nLondon into a truly global \ncareers-first university. \nThe milestones we’ve \nachieved this year \ncontinue to demonstrate \nhow Vision 2028 turns \nambition into action \n— and ensures our \ngraduates are ready to \nshape a more connected, \nequitable and sustainable \nfuture.”\nPROFESSOR AMANDA BRODERICK, \nVICE-CHANCELLOR & PRESIDENT OF \nTHE UNIVERSITY OF EAST LONDON\n5\n4\n2024–2025  ANNUAL REPORT"
       },
       {
         "rank": 3,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 7",
-        "page_number": 7,
-        "row_number": 0,
-        "distance": 0.9724505543708801,
-        "text": "or & \nPresident, the Executive Board and the \nUniversity’s staff, students, partners and alumni.  \nTheir talent, resilience and ambition give life to \nVision 2028 and meaning to our mission. As an \nalumnus, I know first-hand what a UEL education \nmakes possible. As Chair, I am confident that \nthe University is exceptionally well governed, \nfinancially strong and strategically positioned to \ndeliver even greater impact in the year ahead.\nTogether, we will continue to raise our game to \nensure that opportunity is not a privilege for the \nfew, but a promise delivered for the many.\nWITH BEST WISHES,\nSTEVE ARMSTRONG\n12\n13\n2024–2025  ANNUAL REPORT"
-      },
-      {
-        "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 36",
-        "page_number": 36,
-        "row_number": 0,
-        "distance": 0.9961169958114624,
-        "text": "sion as central \nto the realisation of Vision 2028. \nOur Athena Swan Silver award \ndemonstrates both our progress and \nour next steps to create an equitable \nenvironment for all members of our \ncommunity.” \nProfessor Amanda Broderick\nVice-Chancellor and President \nProgressing Social Justice\n70 71\nAnnual Report 23/24"
-      },
-      {
-        "rank": 5,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 24",
-        "page_number": 24,
-        "row_number": 0,
-        "distance": 1.0370146036148071,
-        "text": "24/25, with bold plans under consideration for how the University could \nevolve by 2040. These forward-thinking initiatives aim to ensure that \nUEL remains at the cutting edge of higher education, creating a future-\nready environment that supports innovation, sustainability, and a thriving \ncommunity for years to come.\n47\nAnnual Report 23/2446"
-      },
-      {
-        "rank": 6,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 41",
-        "page_number": 41,
-        "row_number": 0,
-        "distance": 1.0383702516555786,
-        "text": "Looking to the \nfuture with four \nnew strategies\nVision 2028 is driven by four focused strategies. They are all guided by the \nfour institutional priorities we have discussed in this report: promoting a \nsustainable 5.0 economy, advancing social justice, enhancing health gain \nand wellness, and serving as a global and local anchor. \nThe Education and Experience strategy charts a course for a seamless \nand truly inclusive experience that empowers UEL students to succeed. \nThe Careers and Enterprise strategy lays out our plans for industry \npartnerships and careers support that equip students with the skills \nand competencies needed to thrive in a constantly changing modern \nworkforce.  \nThe Impact and Innovation strategy will build our research capacity \nand enhance the real-world impact of the pioneering research work \nundertaken by UEL academics and postgraduate researchers, while \nour Sustainable Growth and Diversification strategy underwrites \nour continued progress towards Vision 2028's goals, by prioritising \nenvironmental and financial sustainability in an increasingly complex higher \neducation landscape. \nTogether, we march forward into the second phase of Vision 2028. We \nw"
-      },
-      {
-        "rank": 7,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 4",
         "page_number": 4,
@@ -563,13 +527,49 @@
         "text": "A University for a \nChanging W orld:  \nUEL in Numbers \nExpanding horizons: \nIn 2024/2025, 42,062 students chose to \nstudy with us — 21,876  on campus and \n20,186 through our growing network of UK \nand international partners. Since the launch \nof Vision 2028, our student community has \nincreased by 150%, reflecting UEL’s appeal \nas a university built for the future. \nConnected to the world: \nOur students come from over 160 nations, \nbringing global perspectives to every \nclassroom, laboratory and studio. \nProudly diverse:\nWe are the UK’s most socially inclusive \nuniversity. This vibrant diversity fuels innova-\ntion, collaboration and creativity across our \ncampuses and partner institutions.\nA Local and Global Anchor.  \nA Place of Purpose. A Force for Change.\n7\n6\n2024–2025  ANNUAL REPORT"
       },
       {
+        "rank": 4,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 7",
+        "page_number": 7,
+        "row_number": 0,
+        "distance": 1.0689058303833008,
+        "text": "onomic, social and educational value at \nunmatched pace and scale.\nMy thanks go to the Vice-Chancellor & \nPresident, the Executive Board and the \nUniversity’s staff, students, partners and alumni.  \nTheir talent, resilience and ambition give life to \nVision 2028 and meaning to our mission. As an \nalumnus, I know first-hand what a UEL education \nmakes possible. As Chair, I am confident that \nthe University is exceptionally well governed, \nfinancially strong and strategically positioned to \ndeliver even greater impact in the year ahead.\nTogether, we will continue to raise our game to \nensure that opportunity is not a privilege for the \nfew, but a promise delivered for the many.\nWITH BEST WISHES,\nSTEVE ARMSTRONG\n12\n13\n2024–2025  ANNUAL REPORT"
+      },
+      {
+        "rank": 5,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 4",
+        "page_number": 4,
+        "row_number": 0,
+        "distance": 1.1027517318725586,
+        "text": "al Gateway \nWe demonstrate our \ncommitment to bridging \nglobal and local perspectives \nfor mutual benefit. \nSocial Justice\nWe reflect on our efforts \nto promote fairness and \naddress inequalities across \nall facets of society. \nHealth Gain \nand Wellness \nWe showcase our initiatives \nto enhance health and \nwellbeing, advancing \ninnovative approaches to \nimprove quality of life. \n“Receiving strong external \nrecognition underscores the \ntransformative work UEL has done, \nand continues to do, to realise our \ntransformative Vision 2028 strategy. \nVision 2028 has produced tangible \nresults that are positively impacting \nlives, and there is still more we look \nforward to achieving.”\nProfessor Amanda Broderick \nVice-Chancellor and President\n£\nAnnual Report 23/24\n76\nAnnual Report 23/24"
+      },
+      {
+        "rank": 6,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 24",
+        "page_number": 24,
+        "row_number": 0,
+        "distance": 1.1240220069885254,
+        "text": "d by solar panels) across \nour campuses, contributing to a greener, more sustainable campus and \nhelping achieve our carbon net zero vision.\nFinally, planning and design work for the new Health Campus development \ncontinues to move forward, with construction on the main academic \nbuilding due to begin during summer-2025.\nLooking ahead, UEL will continue to invest in capital projects throughout \n2024/25, with bold plans under consideration for how the University could \nevolve by 2040. These forward-thinking initiatives aim to ensure that \nUEL remains at the cutting edge of higher education, creating a future-\nready environment that supports innovation, sustainability, and a thriving \ncommunity for years to come.\n47\nAnnual Report 23/2446"
+      },
+      {
+        "rank": 7,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 6",
+        "page_number": 6,
+        "row_number": 0,
+        "distance": 1.135077953338623,
+        "text": "We are the  \nUniversity of  \nEast London \nAn inclusive, innovative and passionate \ncommunity\nGrowing:  In 2023/24, we enrolled 3 9,11 9 students including \n1 9, 5 4 8 on-campus students and 19 ,571 through partnerships - \n6,112 with UK partners and 13,459 with overseas partners. \nOver the six years of Vision 2028, our student population has \ngrown 120%.\nGlobal: Our community represents 160+ different \nnationalities \nDiverse: our students identify as 23.1% White;  \n31.6% Asian; 22.3% Black; 1.2% Mixed Heritage; and 14.2% \n‘Other’ (7% chose not to give an answer) \n1010 11\nAnnual Report 23/2410"
+      },
+      {
         "rank": 8,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 22",
-        "page_number": 22,
+        "section": "Page 28",
+        "page_number": 28,
         "row_number": 0,
-        "distance": 1.0655262470245361,
-        "text": "livering measurable results.\nUnderpinning this rise is UEL’s Careers \nGuarantee, which commits every student to work- \nrelated learning from the outset. The rise is also \nsupported by our Mental Wealth & Professional \nFitness curriculum, enhanced employer engage-\nment, and embedded enterprise opportunities. \nUEL outperformed many peer institutions in \nnarrowing graduate outcome gaps and driving \nsocial mobility.\nThis recognition underscores UEL’s growing \nreputation for turning ambition into opportunity \nand reinforces our strategic goals under Vision \n2028. It is a testament to the dedication of \nstaff, partners, and students, and reinforces our \nmission to make inclusive, high-impact careers \naccessible to all.\n43\n42\n2024–2025  ANNUAL REPORT"
+        "distance": 1.145827293395996,
+        "text": "A student  \nexperience  \nlike no other\nAt the University of East London, the \nstudent experience is defined by purpose, \nbelonging and transformation. Thousands \naccess our life-changing pathways each \nyear—programmes that break cycles of \ndisadvantage, promote wellbeing and \ninclusion and prepare graduates to thrive in \nthe careers and communities of the future.\nIn 2024/2025, we built on our reputation \nas one of the UK’s most inclusive and \nstudent-ready universities. Guided by \nVision 2028, UEL continued to embed \nequity, health and opportunity at every \nstage of the student journey.\n54\n55\n2024–2025  ANNUAL REPORT"
       }
     ]
   },
@@ -579,70 +579,70 @@
     "expected_source_provisional": "uel_annual_report_2023_24.pdf",
     "expected_section_provisional": "",
     "label_status": "provisional",
-    "latency_seconds": 0.2072,
+    "latency_seconds": 0.2724,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 32",
-        "page_number": 32,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 26",
+        "page_number": 26,
         "row_number": 0,
-        "distance": 0.7960668206214905,
-        "text": "holding a person in slavery, servitude, \nforced or compulsory labour, or facilitating \ntheir travel with the intention of exploiting them \nshortly thereafter. \nUEL’s Business  \nUEL is an exempt charity under the terms \nof the Charities Act 2011, with the Office for \nStudents (OfS) acting as the Principal Regulator. \nOur charitable objectives focus on the delivery \nof education and research. As a charity, the \nUniversity must operate for the public benefit. \nWe are a UK-based university providing \neducational services to UK and international \nstudents and carrying out research activities. \nWe partner with UK and internationally based \nacademic institutions and educational providers \nwho are able to deliver UEL courses and their \nown. In addition, we partner with international \nstudent recruitment agents around the world.  \nUEL has five academic Schools and four \nresearch institutes which are supported by \nthe Office for Institutional Equity (OIE) and by \na range of professional services departments, \nincluding Student Services, External Relations, \nProcurement, Finance, People & Culture, Estates, \nInformation Technology, and Compliance, \nGovernance & Legal Services. \n \nWe have 1,55"
+        "distance": 0.7554264068603516,
+        "text": "allist \nChristine Ohuruogu MBE.\nUEL ’s Royal Docks School of Business and Law \ncontinued to provide services through its practice-\nbased centres: the Legal Advice Centre, used by \n360 local residents, T ax and Accountancy Clinic \nand Business Advice Centre. These centres offer \nfree legal, financial and business advice to the \nlocal community, empowering individuals with the \nknowledge and support they need to navigate \ncomplex issues.  \nUEL ’s outreach programmes \nin local schools, including \nsummer schools and access \nprograms, are also helping \nto break down barriers to \nhigher education. These \ninitiatives not only support \nlocal students but also \nstrengthen UEL ’s position \nas a critical partner in the \neducational and economic \ndevelopment of the region. \nCreating Place as both a Local Anchor and Global Gateway\n50 51\nAnnual Report 23/24"
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 26",
-        "page_number": 26,
+        "section": "Page 44",
+        "page_number": 44,
         "row_number": 0,
-        "distance": 0.8354395627975464,
-        "text": "ccess to high \nquality facilities and to higher education by brining \nyoung people to UEL ’s SportDock and engaging \nthem with sport and role models. \nIn 2024, over 1,683 children from 20 local schools \ntook part in the programme. This year, participants \nhad the opportunity to meet Olympic gold medallist \nChristine Ohuruogu MBE.\nUEL ’s Royal Docks School of Business and Law \ncontinued to provide services through its practice-\nbased centres: the Legal Advice Centre, used by \n360 local residents, T ax and Accountancy Clinic \nand Business Advice Centre. These centres offer \nfree legal, financial and business advice to the \nlocal community, empowering individuals with the \nknowledge and support they need to navigate \ncomplex issues.  \nUEL ’s outreach programmes \nin local schools, including \nsummer schools and access \nprograms, are also helping \nto break down barriers to \nhigher education. These \ninitiatives not only support \nlocal students but also \nstrengthen UEL ’s position \nas a critical partner in the \neducational and economic \ndevelopment of the region. \nCreating Place as both a Local Anchor and Global Gateway\n50 51\nAnnual Report 23/24"
+        "distance": 0.8967539072036743,
+        "text": "world. \nUEL has five academic schools which are supported by the Office for Institutional Equity \n(OIE) and by a range of professional services departments, including Student Services, \nExternal Relations, Finance, Human Resources, Estates, Information Technology, and \nCompliance Governance and Legal Services.\nWe have approximately 1,700 employees and over 39,000 students globally, with nearly \n20,000 on-campus in the UK. We have an annual turnover of over £279 million (based on \n2023/24 results). \nWe have two wholly owned subsidiaries, UEL Professional Services Limited and Knowledge \nDock (UEL) Limited and they are included within the scope of this statement. \nOur students are represented by the University of East London Students’ Union. Although \nthe Students’ Union is an independent organisation, we monitor its budget and spend so it is \nalso included within the scope of this statement.\nModern slavery is defined as the recruitment, movement, harbouring or \nreceiving of children, women, or men through the use of force, coercion, abuse of \nvulnerability, deception or other means. This is for the purpose of exploitation. \nThe Modern Slavery Act 2015 defines slavery as holding a person in slavery, \nservitude, forced or compulsory labour, or facilitating their travel with the \nintention of exploiting them shortly thereafter.\nDefinition\nOur business\nUEL ’s supply chains \nLike all universities, we purchase a wide range of goods and services from our suppliers. \nThese include stat"
       },
       {
         "rank": 3,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 26",
-        "page_number": 26,
-        "row_number": 0,
-        "distance": 0.8637515902519226,
-        "text": "eaningful \nimpact. This shortlisting affirms UEL’s role as \na national exemplar of how universities can \npartner locally and innovate globally.\nStart-up Profile: \nLodoland \nUEL and Newham \nPartnership \nShortlisted for \nNational AI Award\nA Global Gateway for Education,  \nInnovation and Opportunity\nIn 2024/2025, UEL strengthened our position as \na global gateway for education and innovation, \nexpanding international reach and impact. Now \namong the UK’s top providers of Transnational \nEducation (TNE), UEL’s global footprint grew \nthrough new partnerships and the success of \nestablished collaborations — uniting education, \nenterprise and research across continents.\nFor the first time, enrolments on UEL degrees \ndelivered with international partners surpassed \n26,000 students, including over 10,000 \nthrough our UNICAF partnership and 5,500 \nvia Metropolitan College in Greece — Europe’s \nlargest transnational education partnership.\nUEL’s ‘glocal anchor’ model, a cornerstone of \nVision 2028, continues to link local innovation \nwith global opportunity, advancing our goal to \nbe the UK’s leading careers-first university. \nThis year, the University deepened ties with key \nregions including"
-      },
-      {
-        "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 24",
         "page_number": 24,
         "row_number": 0,
-        "distance": 0.8791503310203552,
-        "text": "n between students, \nresearchers, and local businesses, and provides an inclusive environment \nto test, research, and adapt sustainability technology in real-world \nsettings.\nOther key highlights include completing our first academic pilot of Your \nSpace, Your Place, creating activity-based, flexible working environments \nfor the Royal Docks School of Business and Law, encouraging staff \nand students to connect and collaborate seamlessly.  To support our \narchitectural and visual art students, a multi-use exhibition space was \ncreated within the AVA Building entrance to better showcase students’ \nwork.\nUEL’s reputation as a global gateway continues to progress, driven by our \nrobust network of international partnerships. This year saw significant \nstrides in deepening our existing relationships while also establishing new, \ndynamic collaborations.\nThe University continued to forge strategic partnerships across North \nAmerica, Europe and Asia, and is now in the top 10 per cent of Transnational \nEducation (TNE) providers in the UK, with strong partnerships that include \nMetropolitan College in Greece.\nA high-level delegation, led by Vice-Chancellor and President Professor \nAmanda Bro"
+        "distance": 0.9208377003669739,
+        "text": "ross the east London community, UEL is reinforcing its role as a socially rooted \ninstitution — one that invests in the futures of all learners, supports resilience and builds healthier \ncommunities together.\n47\n46\n2024–2025  ANNUAL REPORT"
+      },
+      {
+        "rank": 4,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 26",
+        "page_number": 26,
+        "row_number": 0,
+        "distance": 0.9267725944519043,
+        "text": "tions — uniting education, \nenterprise and research across continents.\nFor the first time, enrolments on UEL degrees \ndelivered with international partners surpassed \n26,000 students, including over 10,000 \nthrough our UNICAF partnership and 5,500 \nvia Metropolitan College in Greece — Europe’s \nlargest transnational education partnership.\nUEL’s ‘glocal anchor’ model, a cornerstone of \nVision 2028, continues to link local innovation \nwith global opportunity, advancing our goal to \nbe the UK’s leading careers-first university. \nThis year, the University deepened ties with key \nregions including Greece, Egypt, India and the \nUSA, each delivering measurable outcomes in \neducation, enterprise and research collaboration.\nIn Egypt, UEL expanded our seven-year partnership \nwith Ain Shams University, secured new grants to \ndrive excellence in STEM education, and launched \nan International Branch Campus in collaboration \nwith the European Universities in Egypt. \nIn India, the Indian Industry Advisory Board \nstrengthened connections between UEL, alumni \nand industry leaders, advancing employability \nand entrepreneurship. We also signed a landmark \nMemorandum of Understanding with the Indian \nInstitute of Technology Madras, one of India’s \nhighest-ranked and most prestigious universi-\nties. The agreement immediately enables UEL \nstudents to study at IIT Madras’s world-class \ncampus in Chennai, while welcoming IIT Madras \nstudents to UEL in London.\nThe SCOUT Programme on Sustainability in"
       },
       {
         "rank": 5,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 25",
-        "page_number": 25,
+        "section": "Page 22",
+        "page_number": 22,
         "row_number": 0,
-        "distance": 0.9004173874855042,
-        "text": "joint academic initiatives. Professor Broderick highlighted UEL’s Vision \n2028 strategy, which aligns with Egypt’s Strategy 2030, and emphasized \nthe importance of international collaborations in fostering academic \nexcellence. \nUEL also announced an agreement in May with the University of South \nFlorida in the United States for the two institutions to collaborate across \na range of key academic areas, fostering innovation, enhancing student \nopportunities and driving impactful research.\nThe two universities share a focus on transforming their respective local \ncommunities, with UEL’s focus as an anchor institution in east London \nsharing many of the characteristics of USF’s vision to transform the \nTampa area of Florida. \nOur student population is comprised of 160+ nationalities, and UEL ranks \nsecond among UK institutions for its Indian student population (HESA). \nWe remain committed to strengthening our relationship with India, \ncontinuously working on partnerships with Indian educational institutions \nto enhance opportunities for both current and future students. \nThis year, new partnerships were forged with Indian state industry-\nacademia convening boards, leading to a hackath"
+        "distance": 0.9411777257919312,
+        "text": "Creating Place as both \na Local Anchor and \nGlobal Gateway\nThe University of East London was founded in Newham 126 years \nago and our roots in our community run deep.  We’re proud to \nfoster opportunity and growth in east London through educational \nopportunities, research, events and collaborations. We also \nbelieve strongly in our role as an anchor institution in a location \nthat serves as an economic and cultural gateway to the world. We \nare committed to impactful education and global engagement, \nleveraging our unique heritage and location for the benefit of the \ndiverse communities we serve. We are a global family of students, \nstaff, alumni, partners, and businesses, representing over 160 \nnationalities.\n“For over 125 years as both a pivotal \nlocal anchor and a global gateway, the \nUniversity of East London has stood as a \ncornerstone, addressing the shared needs \nof its rich, diverse local community and \ndeeply interconnected global industries. \nUEL is a beacon for impactful education \nand global engagement, leveraging \nour unique heritage and strategic city \nlocation for the direct benefit of the diverse \ncommunities we serve.” \nProfessor Paul Marshall\nVice-President (Global Campus)  \n& Pro Vice-Chancellor (Careers  \nand Enterprise) \n43\nAnnual Report 23/2442"
       },
       {
         "rank": 6,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 27",
-        "page_number": 27,
+        "section": "Page 25",
+        "page_number": 25,
         "row_number": 0,
-        "distance": 0.9134539365768433,
-        "text": "Last year, the UEL Outreach and Access team:\nWorked with \nTo o k\nDelivered\n3,911\n3,053\n105\nstudents across\ntelephone enquiries \nand referred\nlocal community \noutreach activities\n 105\n238\nschools  \nand colleges\nto our Pre-Entry \nProgramme\nIn 2024, the University launched the Royal Docks Schools, \nColleges, and Community Partnership, a values-based \nalliance that focuses on how we can collectively strengthen \nthe communities we serve and develop mutually beneficial \nworking relationships. The objective of the partnership, \nas it evolves, is to make a real difference to those living, \nworking, and studying in east London, raising aspirations, \nand removing barriers. The partnership is a catalyst for \ntransformative change across the east London community, \nthat will help to redefine the educational and community \nlandscape and empower the next generation of learners.\nUEL is committed to making a tangible difference in the lives \nof east London residents, reaffirming its role as a key player \nin the region’s growth and prosperity.\n“Our UEL Outreach plays a significant role \nin expanding our students' horizons, helping \nthem envision pathways they may not have \nconsidered before. Our le"
+        "distance": 0.9602908492088318,
+        "text": "joint academic initiatives. Professor Broderick highlighted UEL’s Vision \n2028 strategy, which aligns with Egypt’s Strategy 2030, and emphasized \nthe importance of international collaborations in fostering academic \nexcellence. \nUEL also announced an agreement in May with the University of South \nFlorida in the United States for the two institutions to collaborate across \na range of key academic areas, fostering innovation, enhancing student \nopportunities and driving impactful research.\nThe two universities share a focus on transforming their respective local \ncommunities, with UEL’s focus as an anchor institution in east London \nsharing many of the characteristics of USF’s vision to transform the \nTampa area of Florida. \nOur student population is comprised of 160+ nationalities, and UEL ranks \nsecond among UK institutions for its Indian student population (HESA). \nWe remain committed to strengthening our relationship with India, \ncontinuously working on partnerships with Indian educational institutions \nto enhance opportunities for both current and future students. \nThis year, new partnerships were forged with Indian state industry-\nacademia convening boards, leading to a hackathon and Turing-funded \nplacement scheme for students with the Tamil Nadu state’s top \nemployers. UEL also sealed new high-profile partnerships in sustainable \nenergy with two of India’s top ranked institutions, IIT Delhi and IIT Madras. \nA new India-based head of alumni and careers worked to forge st"
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 18",
-        "page_number": 18,
+        "section": "Page 27",
+        "page_number": 27,
         "row_number": 0,
-        "distance": 0.9212113618850708,
-        "text": "rt-up, and mentoring \nvia the UEL Founders Network. The Founders Network allows UEL \nstudents and graduates to share experiences, get support, and learn from \nmore experienced entrepreneurs within the University community. UEL \nstudents and graduate entrepreneurs who join the network can connect \nwith like-minded founders, celebrate business goals and learn from \nexperienced individuals.\n“BACK:ED is not just about \nhaving the best products/services \nor the most innovative ideas; it's \nabout cultivating a relentless \nfocus on nurturing results for our \nstudents, embedding a culture of \ncollaboration, and maintaining \nthe agility to adapt in an ever-\nchanging landscape”\nVonley Joseph\nUEL Student Enterprise Manager\nIn the past five years,  \nUEL has helped support\nWhat do UEL students \ndo after graduating?\nOver\n10%\nof our graduates in work are employed by \nTimes 100 companies, including Apple, \nAccenture, Clifford Chance, NHS, Civil Service \nand local government\nOver\n33%\nOur graduates deeply care \nabout their communities –\nwork in health \nprofessions or enter \nthe education sector. \n7%\nMany UEL graduates are \nentrepreneurial, with \nstarting their own \nbusinesses within a \nyear of gradu"
+        "distance": 0.9614226818084717,
+        "text": "Last year, the UEL Outreach and Access team:\nWorked with \nTo o k\nDelivered\n3,911\n3,053\n105\nstudents across\ntelephone enquiries \nand referred\nlocal community \noutreach activities\n 105\n238\nschools  \nand colleges\nto our Pre-Entry \nProgramme\nIn 2024, the University launched the Royal Docks Schools, \nColleges, and Community Partnership, a values-based \nalliance that focuses on how we can collectively strengthen \nthe communities we serve and develop mutually beneficial \nworking relationships. The objective of the partnership, \nas it evolves, is to make a real difference to those living, \nworking, and studying in east London, raising aspirations, \nand removing barriers. The partnership is a catalyst for \ntransformative change across the east London community, \nthat will help to redefine the educational and community \nlandscape and empower the next generation of learners.\nUEL is committed to making a tangible difference in the lives \nof east London residents, reaffirming its role as a key player \nin the region’s growth and prosperity.\n“Our UEL Outreach plays a significant role \nin expanding our students' horizons, helping \nthem envision pathways they may not have \nconsidered before. Our learners gain valuable \ninsights into higher education opportunities, \nboosting their confidence and aspirations.\nOur UEL partnership not only supports \nindividual student progression but also \nstrengthens our college’s mission to provide \ninclusive, equitable opportunities for all.” \n“It is rewarding"
       },
       {
         "rank": 8,
@@ -650,8 +650,8 @@
         "section": "Page 27",
         "page_number": 27,
         "row_number": 0,
-        "distance": 0.9259326457977295,
-        "text": "UEL is dedicated to \npromoting civic engagement that positively \nimpacts societal wellbeing. Our practice \ncentres align with this ethos, significantly \ncontributing to local and global public and \ncommunity engagement.” \n“University of East London is a huge part \nof our community in Newham. I have \nseen firsthand its positive impact on \nthe east London. It has always been an \nenterprising, vibrant, and forward-looking \ninstitution.”\nMahmoud Warsame \nNewham Sixth Form Advice and  \nRecruitment Manager (Careers Leader)\nTania Morgan\nUEL law graduate and Newham resident \nSaadiya Ahmad \nDirector of Careers and Enterprise,  \nwho leads RDSBL’s practice-based centres.\nSir Stephen Timms \nMP for East Ham\nCreating Place as both a Local Anchor and Global Gateway\n53\nAnnual Report 23/2452\nAnnual Report 23/24"
+        "distance": 0.9862540364265442,
+        "text": "spirations.\nOur UEL partnership not only supports \nindividual student progression but also \nstrengthens our college’s mission to provide \ninclusive, equitable opportunities for all.” \n“It is rewarding that people from Newham or \nlocal areas can come to a place that is local \nto them to get advice which is not accessible \nelsewhere, especially when they don’t know \nwhere to turn. The Legal Advice Centre is like \na one-stop shop for free legal advice, through \nwhich we can usually support anyone who \nneeds it.” \n“UEL ensures that the community receives \nlocal support and students gain invaluable \nskills through our various centres. As a \nleading educational anchor institution \nin east London, UEL is dedicated to \npromoting civic engagement that positively \nimpacts societal wellbeing. Our practice \ncentres align with this ethos, significantly \ncontributing to local and global public and \ncommunity engagement.” \n“University of East London is a huge part \nof our community in Newham. I have \nseen firsthand its positive impact on \nthe east London. It has always been an \nenterprising, vibrant, and forward-looking \ninstitution.”\nMahmoud Warsame \nNewham Sixth Form Advice and  \nRecruitment Manager (Careers Leader)\nTania Morgan\nUEL law graduate and Newham resident \nSaadiya Ahmad \nDirector of Careers and Enterprise,  \nwho leads RDSBL’s practice-based centres.\nSir Stephen Timms \nMP for East Ham\nCreating Place as both a Local Anchor and Global Gateway\n53\nAnnual Report 23/2452\nAnnual Report"
       }
     ]
   },
@@ -661,7 +661,7 @@
     "expected_source_provisional": "ofs_student_outcomes.html",
     "expected_section_provisional": "",
     "label_status": "provisional",
-    "latency_seconds": 0.2516,
+    "latency_seconds": 0.2409,
     "retrieved": [
       {
         "rank": 1,
@@ -669,8 +669,8 @@
         "section": "Webpage",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.6192732453346252,
-        "text": "Student outcomes data dashboard Official statistics About the dashboard About the data dashboard Dashboard user guide Explore the dashboard Data dashboard Queries and feedback Data FAQs Get the data The indicators included in the student outcomes data dashboard are also available in a tabular format as Excel workbooks or CSV files. We have published the student outcomes data dashboard as official statistics . Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Partnership population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file con"
+        "distance": 0.7617703080177307,
+        "text": "ehensive set of rounding and suppression criteria. Anyone wishing to use the data must follow the guidelines for appropriate use . Archived data We have retained datafiles related to the student outcomes dashboard published previously. The archived datafiles reflect the OfS's position prior to any investigations opened for the 2022-23 assessment cycle and do not reflect any judgements made by the OfS. As a result, a provider with data below a numerical threshold does not necessarily mean that positive student outcomes are not being delivered. In addition, providers in these datafiles may have submitted data amendments that were subsequently accepted but are not reflected in this data. Please refer to the data dashboard or the data downloads above for our most up-to-date information on student outcomes. July 2024 datafiles There are additional risks to data quality in some areas of the 2022-23 returns, but in general we consider the data is fit for purpose and facilitates robust measures of student outcomes and experiences. Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the"
       },
       {
         "rank": 2,
@@ -678,8 +678,8 @@
         "section": "Webpage",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.704927921295166,
-        "text": "refer to the data dashboard or the data downloads above for our most up-to-date information on student outcomes. July 2024 datafiles There are additional risks to data quality in some areas of the 2022-23 returns, but in general we consider the data is fit for purpose and facilitates robust measures of student outcomes and experiences. Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Partnership population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) July 2023 datafiles Excel files The Excel w"
+        "distance": 0.7814967632293701,
+        "text": "Student outcomes data dashboard Official statistics About the dashboard About the data dashboard Dashboard user guide Explore the dashboard Data dashboard Queries and feedback Data FAQs Get the data The indicators included in the student outcomes data dashboard are also available in a tabular format as Excel workbooks or CSV files. We have published the student outcomes data dashboard as official statistics . Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Partnership population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) Data protection For data protection purposes, we have applied a comprehensive set of rounding and suppression criteria. Anyone wishing to use the data must follow the guidelines for appropriate use . Archived data We have retained datafiles related to the student outco"
       },
       {
         "rank": 3,
@@ -687,8 +687,8 @@
         "section": "Webpage",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.8416775465011597,
-        "text": "he data from the apprenticeship completion taught table. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) April 2023 datafiles Excel files Taught or registered population for each provider (zipped) Taught population for each provider (zipped) CSV files Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) September 2022 datafiles Excel files Download the Excel workbooks: Taught or registered population for each provider (zipped) Download the Excel workbooks: Taught population for each provider (zipped) CSV files Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) Published 30 September 2022 Last updated 05 February 2026 + show all updates 05 February 2026 The data has been updated after an error was identified in the calculation of the standard error for the difference from benchmark estimates. This led to the estimates being too low in the previous version of this release. 24 September 2025 When we updated the student outcomes release on 21 August 2025,"
+        "distance": 0.9276447296142578,
+        "text": "iew of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Partnership population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) July 2023 datafiles Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Note : The workbooks showing the taught population for each provider were updated in April 2024 to remove the apprenticeships completion page due to an error. This error did not impact any other pages, or the data in the Tableau or csv files. Please use the csv file or contact us on [email protected] if you need access to the data from the apprenticeship completion taught table. CSV files The CSV files are available in tw"
       },
       {
         "rank": 4,
@@ -696,44 +696,44 @@
         "section": "Webpage",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.8774577379226685,
-        "text": "s The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) July 2023 datafiles Excel files The Excel workbooks are split into two downloads corresponding to the different views of a provider’s student population. Each download contains one workbook for each provider. Taught or registered population for each provider (zipped) This is the view of a provider’s student population as shown on the overview page of the dashboard. Taught population for each provider (zipped) This view of a provider’s student population is accessible from the detailed view page of the dashboard. Note : The workbooks showing the taught population for each provider were updated in April 2024 to remove the apprenticeships completion page due to an error. This error did not impact any other pages, or the data in the Tableau or csv files. Please use the csv file or contact us on [email protected] if you need access to the data from the apprenticeship completion taught table. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing a"
+        "distance": 1.0373549461364746,
+        "text": "eau or csv files. Please use the csv file or contact us on [email protected] if you need access to the data from the apprenticeship completion taught table. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) April 2023 datafiles Excel files Taught or registered population for each provider (zipped) Taught population for each provider (zipped) CSV files Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) September 2022 datafiles Excel files Download the Excel workbooks: Taught or registered population for each provider (zipped) Download the Excel workbooks: Taught population for each provider (zipped) CSV files Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) Published 30 September 2022 Last updated 05 February 2026 + show all updates 05 February 2026 The data has been updated after an error was identified in the calculation of the standard error for the difference from benchmark estimates. This led to the estimates being too low in the previous version of this release. 24 September 2025 When we updated the student outcomes release on 21 August 2025, the csv files were not correctly replaced. We have now uploaded the correct versions of these files in line with the dashboard and Excel files, which were correct. 21 August 2025 There was an issue w"
       },
       {
         "rank": 5,
-        "source": "ofs_student_outcomes.html",
-        "section": "Webpage",
+        "source": "institutional_performance.xlsx",
+        "section": "Student Satisfaction",
         "page_number": 0,
-        "row_number": 0,
-        "distance": 0.9173277616500854,
-        "text": "ation is accessible from the detailed view page of the dashboard. CSV files The CSV files are available in two formats: Download the CSV files for each provider (zipped) Download a single CSV file containing all providers (zipped) Data protection For data protection purposes, we have applied a comprehensive set of rounding and suppression criteria. Anyone wishing to use the data must follow the guidelines for appropriate use . Archived data We have retained datafiles related to the student outcomes dashboard published previously. The archived datafiles reflect the OfS's position prior to any investigations opened for the 2022-23 assessment cycle and do not reflect any judgements made by the OfS. As a result, a provider with data below a numerical threshold does not necessarily mean that positive student outcomes are not being delivered. In addition, providers in these datafiles may have submitted data amendments that were subsequently accepted but are not reflected in this data. Please refer to the data dashboard or the data downloads above for our most up-to-date information on student outcomes. July 2024 datafiles There are additional risks to data quality in some areas of the 20"
+        "row_number": 20,
+        "distance": 1.0520713329315186,
+        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2023/24\nSchool: RDSBL\nCategory: Overall\nSatisfaction Rate: 78"
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Satisfaction",
         "page_number": 0,
-        "row_number": 4,
-        "distance": 1.05622398853302,
-        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2023/24\nSchool: Computing\nCategory: Overall\nSatisfaction Rate: 80"
+        "row_number": 19,
+        "distance": 1.053021788597107,
+        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2022/23\nSchool: RDSBL\nCategory: Overall\nSatisfaction Rate: 80"
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
-        "section": "Programme Performance",
+        "section": "Student Satisfaction",
         "page_number": 0,
-        "row_number": 4,
-        "distance": 1.0639029741287231,
-        "text": "Worksheet: Programme Performance\nAcademic Year: 2024/25\nSchool: Education\nProgramme: Primary Education\nEnrolments: 720\nContinuation Rate: 87\nCompletion Rate: 85"
+        "row_number": 21,
+        "distance": 1.0543173551559448,
+        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2024/25\nSchool: RDSBL\nCategory: Overall\nSatisfaction Rate: 74"
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Satisfaction",
         "page_number": 0,
-        "row_number": 5,
-        "distance": 1.0654526948928833,
-        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2024/25\nSchool: Computing\nCategory: Overall\nSatisfaction Rate: 76"
+        "row_number": 8,
+        "distance": 1.0716220140457153,
+        "text": "Worksheet: Student Satisfaction\nAcademic Year: 2023/24\nSchool: ACE\nCategory: Overall\nSatisfaction Rate: 80"
       }
     ]
   },
@@ -743,7 +743,7 @@
     "expected_source_provisional": "institutional_performance.txt",
     "expected_section_provisional": "STUDENT RETENTION",
     "label_status": "provisional",
-    "latency_seconds": 0.251,
+    "latency_seconds": 0.2115,
     "retrieved": [
       {
         "rank": 1,
@@ -751,17 +751,17 @@
         "section": "STUDENT RETENTION",
         "page_number": 0,
         "row_number": 0,
-        "distance": 0.5065134167671204,
-        "text": "STUDENT RETENTION\nOverall student retention rate: 84%.\nPrevious year retention rate: 87%.\nInstitutional retention target: 90%.\nRetention among first-year undergraduate students: 79%.\nRetention among postgraduate taught students: 91%."
+        "distance": 0.5612763166427612,
+        "text": "STUDENT RETENTION\nReporting Period: 2024/25\nSimulated institution-wide student retention rate: 84%.\nSimulated previous-year institution-wide retention rate: 87%.\nInstitutional retention target: 90%.\nSimulated first-year undergraduate retention rate: 79%.\nSimulated postgraduate taught retention rate: 91%.\nThe institution-wide and student-category indicators above are independently specified synthetic values. They are not calculated from the school-level records in the accompanying Excel workbook.\nThe Excel workbook contains undergraduate retention rates for five schools across four academic years. School-level retention comparisons and percentage-point changes should be calculated directly from those records."
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 7,
-        "distance": 0.5682838559150696,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 87\nTarget: 90"
+        "row_number": 4,
+        "distance": 0.5850139856338501,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
       },
       {
         "rank": 3,
@@ -769,53 +769,53 @@
         "section": "Student Retention",
         "page_number": 0,
         "row_number": 9,
-        "distance": 0.573110044002533,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 86\nTarget: 90"
+        "distance": 0.5898780226707458,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 8,
-        "distance": 0.5842037796974182,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Health\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
+        "row_number": 3,
+        "distance": 0.5927043557167053,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 3,
-        "distance": 0.5853874087333679,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 82\nTarget: 90"
+        "row_number": 2,
+        "distance": 0.5927152037620544,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2021/22\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 89\nTarget: 90"
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 2,
-        "distance": 0.5974214673042297,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Business\nLevel: Undergraduate\nRetention Rate: 85\nTarget: 90"
+        "row_number": 5,
+        "distance": 0.5956299901008606,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: ACI\nLevel: Undergraduate\nRetention Rate: 83\nTarget: 90"
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 6,
-        "distance": 0.6079275608062744,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: Education\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
+        "row_number": 8,
+        "distance": 0.5959445238113403,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2023/24\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 88\nTarget: 90"
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
         "page_number": 0,
-        "row_number": 5,
-        "distance": 0.6437748074531555,
-        "text": "Worksheet: Student Retention\nAcademic Year: 2024/25\nSchool: Computing\nLevel: Undergraduate\nRetention Rate: 84\nTarget: 90"
+        "row_number": 7,
+        "distance": 0.604552686214447,
+        "text": "Worksheet: Student Retention\nAcademic Year: 2022/23\nSchool: ACE\nLevel: Undergraduate\nRetention Rate: 90\nTarget: 90"
       }
     ]
   }

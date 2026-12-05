@@ -10,7 +10,7 @@ class OrchestratorAgent:
     for strategic decision support.
     """
 
-    def __init__(self, top_k=3, model="gpt-4.1-mini"):
+    def __init__(self, top_k=5, model="gpt-4.1-mini"):
         self.name = "Orchestrator Agent"
 
         self.retrieval_agent = RetrievalAgent(top_k=top_k)
@@ -129,7 +129,7 @@ if __name__ == "__main__":
     )
 
     orchestrator = OrchestratorAgent(
-        top_k=3,
+        top_k=5,
         model="gpt-4.1-mini"
     )
 

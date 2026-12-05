@@ -60,7 +60,7 @@ MODEL = os.getenv(
     "gpt-4.1-mini"
 )
 
-TOP_K = 3
+TOP_K = 5
 
 QUESTION_FILE = (
     ROOT

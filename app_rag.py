@@ -159,7 +159,7 @@ if st.button("Analyse Question", type="primary"):
             with st.spinner("Retrieving institutional evidence..."):
                 retrieved_documents = search_documents(
                     question,
-                    n_results=3
+                    n_results=5
                 )
 
             # Prepare retrieved evidence for the AI model

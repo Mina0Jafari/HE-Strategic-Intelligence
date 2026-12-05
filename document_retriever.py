@@ -67,7 +67,7 @@ def load_text_sections():
 # -----------------------------------
 def split_text_into_chunks(
     text,
-    chunk_size=1200,
+    chunk_size=1500,
     chunk_overlap=200
 ):
     """
@@ -107,7 +107,7 @@ def split_text_into_chunks(
 # LOAD PDF DOCUMENTS
 # -----------------------------------
 def load_pdf_documents(
-    chunk_size=1200,
+    chunk_size=1500,
     chunk_overlap=200
 ):
     """
@@ -158,7 +158,7 @@ def load_pdf_documents(
 # -----------------------------------
 # INDEX DOWNLOADED PUBLIC WEB SOURCES
 # -----------------------------------
-def load_external_records(chunk_size=1200, chunk_overlap=200):
+def load_external_records(chunk_size=1500, chunk_overlap=200):
     """Create searchable passages from approved, previously downloaded sources.
 
     For large tables, this indexes a bounded sample for discovery. The original
@@ -405,7 +405,7 @@ if __name__ == "__main__":
 
     results = search_documents(
         question,
-        n_results=8
+        n_results=5
     )
 
     print("\nRETRIEVED EVIDENCE")

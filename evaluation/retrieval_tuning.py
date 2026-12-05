@@ -17,16 +17,19 @@ if str(ROOT) not in sys.path:
 
 from document_retriever import search_documents  # noqa: E402
 
-BENCHMARK = Path(__file__).with_name("benchmark_questions.csv")
+BENCHMARK = Path(__file__).with_name("retrieval_benchmark_questions.csv")
 OUTPUT_DIR = Path(__file__).parent / "results"
 TOP_K_VALUES = (3, 5, 8)
 
 
 def is_relevant(hit, row):
-    """Match a manually adjudicated source, optionally a source section."""
+    """Match the expected source and optional source section."""
+
     if hit.get("source", "") != row["expected_source"].strip():
         return False
-    expected_section = row["expected_section"].strip()
+
+    expected_section = row.get("expected_section", "").strip()
+
     return not expected_section or hit.get("section", "") == expected_section
 
 
@@ -43,7 +46,8 @@ def main():
         started = time.perf_counter()
         hits = search_documents(row["question"], n_results=max(TOP_K_VALUES))
         duration = time.perf_counter() - started
-        verified = row["label_status"].strip().lower() == "verified"
+        label_status = row.get("label_status", "provisional").strip().lower()
+        verified = label_status == "verified"
         for k in TOP_K_VALUES:
             selected = hits[:k]
             relevant_ranks = [i for i, hit in enumerate(selected, 1) if is_relevant(hit, row)]
@@ -54,7 +58,7 @@ def main():
                 "question_id": row["question_id"],
                 "split": row["split"],
                 "k": k,
-                "label_status": row["label_status"],
+                "label_status": label_status,
                 "source_hit_at_k": int(bool(relevant_ranks)) if verified else "",
                 "reciprocal_rank": round(rr, 5) if verified else "",
                 "latency_seconds": round(duration, 4),
@@ -64,7 +68,7 @@ def main():
             "question_id": row["question_id"],
             "question": row["question"],
             "expected_source_provisional": row["expected_source"],
-            "label_status": row["label_status"],
+            "label_status": label_status,
             "latency_seconds": round(duration, 4),
             "retrieved": [{
                 "rank": i, "source": hit.get("source"),

@@ -1,0 +1,10 @@
+question_id,category,system,model,status,retrieval_seconds,generation_seconds,total_seconds,input_tokens,output_tokens,total_tokens,planning_input_tokens,planning_output_tokens,generation_input_tokens,generation_output_tokens,generation_total_tokens,planning_method,selected_sources,retrieval_warnings,evidence_count,error
+Q01,retention,standalone,gpt-4.1-mini,ok,0.0,8.5021,8.5021,309,377,686,,,309,377,686,,[],[],0,
+Q01,retention,single_rag,gpt-4.1-mini,ok,8.1242,9.6719,17.7961,1499,698,2197,288,48,1211,650,1861,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],6,
+Q01,retention,multi_agent,gpt-4.1-mini,ok,8.1242,31.6214,39.7456,4983,2158,7141,288,48,4695,2110,6805,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],6,
+Q02,retention,standalone,gpt-4.1-mini,ok,0.0,8.3345,8.3345,312,578,890,,,312,578,890,,[],[],0,
+Q02,retention,single_rag,gpt-4.1-mini,ok,3.2488,10.2365,13.4853,1571,785,2356,291,65,1280,720,2000,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],6,
+Q02,retention,multi_agent,gpt-4.1-mini,ok,3.2488,30.7895,34.0383,5269,2311,7580,291,65,4978,2246,7224,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],6,
+Q03,retention,standalone,gpt-4.1-mini,ok,0.0,6.0084,6.0084,311,391,702,,,311,391,702,,[],[],0,
+Q03,retention,single_rag,gpt-4.1-mini,ok,3.2169,7.3953,10.6122,1571,606,2177,290,64,1281,542,1823,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],6,
+Q03,retention,multi_agent,gpt-4.1-mini,ok,3.2169,54.4994,57.7163,5010,1851,6861,290,64,4720,1787,6507,validated_llm_plan,"['ofs_outcomes', 'institutional']",['No institution was specified. School-level retention analysis uses the simulated Example Metropolitan University dataset for illustrative purposes.'],6,

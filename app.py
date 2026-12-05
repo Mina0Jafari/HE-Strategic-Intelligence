@@ -160,7 +160,7 @@ def workspace():
         else:
             try:
                 with st.spinner('Retrieving evidence, analysing findings and preparing the report…'):
-                    result = OrchestratorAgent(top_k=3, model='gpt-4.1-mini').run(question)
+                    result = OrchestratorAgent(top_k=5, model='gpt-4.1-mini').run(question)
                 st.session_state.analysis_result = result
             except Exception:
                 logging.exception('Strategic analysis failed')

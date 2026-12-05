@@ -4,55 +4,55 @@
     "question": "What is the overall student retention rate?",
     "expected_source_provisional": "institutional_performance.txt",
     "label_status": "provisional",
-    "latency_seconds": 0.8185,
+    "latency_seconds": 0.8016,
     "retrieved": [
       {
         "rank": 1,
         "source": "institutional_performance.txt",
         "section": "STUDENT RETENTION",
-        "distance": 0.3866196572780609
+        "distance": 0.4817746877670288
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5471023321151733
+        "distance": 0.578890323638916
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.582404375076294
+        "distance": 0.5909914970397949
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5862512588500977
+        "distance": 0.5934906601905823
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.587039053440094
+        "distance": 0.5962624549865723
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.597931981086731
+        "distance": 0.6037470698356628
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5995358824729919
+        "distance": 0.6050719618797302
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6091314554214478
+        "distance": 0.6073043346405029
       }
     ]
   },
@@ -61,55 +61,55 @@
     "question": "What was the previous year retention rate and what is the institutional target?",
     "expected_source_provisional": "institutional_performance.txt",
     "label_status": "provisional",
-    "latency_seconds": 0.2709,
+    "latency_seconds": 0.2454,
     "retrieved": [
       {
         "rank": 1,
         "source": "institutional_performance.txt",
         "section": "STUDENT RETENTION",
-        "distance": 0.6085466146469116
+        "distance": 0.6778290271759033
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6750513315200806
+        "distance": 0.7143573760986328
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6851171255111694
+        "distance": 0.7176499962806702
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6883505582809448
+        "distance": 0.7217394113540649
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7101479768753052
+        "distance": 0.722248911857605
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7229474782943726
+        "distance": 0.730060875415802
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7325680255889893
+        "distance": 0.7325449585914612
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7805942296981812
+        "distance": 0.7350304126739502
       }
     ]
   },
@@ -118,55 +118,55 @@
     "question": "What are the institutional strategic priorities?",
     "expected_source_provisional": "institutional_performance.txt",
     "label_status": "provisional",
-    "latency_seconds": 0.2934,
+    "latency_seconds": 0.2284,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 52",
-        "distance": 0.9444906711578369
+        "source": "institutional_performance.txt",
+        "section": "STRATEGIC PRIORITIES",
+        "distance": 0.9917535185813904
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 55",
-        "distance": 1.0299409627914429
+        "section": "Page 52",
+        "distance": 1.0665335655212402
       },
       {
         "rank": 3,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 55",
-        "distance": 1.0385518074035645
+        "distance": 1.0688310861587524
       },
       {
         "rank": 4,
-        "source": "institutional_performance.txt",
-        "section": "STRATEGIC PRIORITIES",
-        "distance": 1.0394763946533203
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 55",
+        "distance": 1.090699553489685
       },
       {
         "rank": 5,
-        "source": "institutional_performance.txt",
-        "section": "DOCUMENT INFORMATION",
-        "distance": 1.0569897890090942
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 39",
+        "distance": 1.106961965560913
       },
       {
         "rank": 6,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 41",
-        "distance": 1.0783883333206177
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 55",
+        "distance": 1.1347013711929321
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 55",
-        "distance": 1.122302770614624
+        "section": "Page 52",
+        "distance": 1.1359009742736816
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 54",
-        "distance": 1.149242639541626
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 41",
+        "distance": 1.175689697265625
       }
     ]
   },
@@ -175,55 +175,55 @@
     "question": "How does undergraduate retention vary by school?",
     "expected_source_provisional": "institutional_performance.xlsx",
     "label_status": "provisional",
-    "latency_seconds": 0.3526,
+    "latency_seconds": 0.267,
     "retrieved": [
       {
         "rank": 1,
         "source": "institutional_performance.txt",
         "section": "STUDENT RETENTION",
-        "distance": 0.513418972492218
+        "distance": 0.6193051934242249
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6930443644523621
+        "distance": 0.7147196531295776
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6975023746490479
+        "distance": 0.7148340940475464
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7184411883354187
+        "distance": 0.721491813659668
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7190441489219666
+        "distance": 0.7232407331466675
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7234808206558228
+        "distance": 0.7459299564361572
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7260468602180481
+        "distance": 0.746796727180481
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.7735385894775391
+        "distance": 0.7487127780914307
       }
     ]
   },
@@ -232,55 +232,55 @@
     "question": "What does UEL say about its careers-first strategy?",
     "expected_source_provisional": "uel_annual_report_2024_25.pdf",
     "label_status": "provisional",
-    "latency_seconds": 0.3463,
+    "latency_seconds": 0.2482,
     "retrieved": [
       {
         "rank": 1,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 25",
-        "distance": 0.691372811794281
+        "section": "Page 22",
+        "distance": 0.700564980506897
       },
       {
         "rank": 2,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 22",
-        "distance": 0.7253900766372681
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 18",
+        "distance": 0.7338478565216064
       },
       {
         "rank": 3,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 18",
-        "distance": 0.7505295276641846
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 25",
+        "distance": 0.7570739984512329
       },
       {
         "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 17",
-        "distance": 0.7614243626594543
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 23",
+        "distance": 0.7994281649589539
       },
       {
         "rank": 5,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 25",
-        "distance": 0.76450514793396
+        "section": "Page 20",
+        "distance": 0.8269292116165161
       },
       {
         "rank": 6,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 22",
-        "distance": 0.775053858757019
+        "section": "Page 2",
+        "distance": 0.8597325682640076
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 17",
-        "distance": 0.7942788600921631
+        "distance": 0.8619245290756226
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 9",
-        "distance": 0.801531195640564
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 18",
+        "distance": 0.8716984391212463
       }
     ]
   },
@@ -289,55 +289,55 @@
     "question": "What controls does UEL describe for safeguarding public funding?",
     "expected_source_provisional": "uel_annual_report_2024_25.pdf",
     "label_status": "provisional",
-    "latency_seconds": 0.2952,
+    "latency_seconds": 0.3169,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 55",
-        "distance": 0.9123799800872803
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 42",
+        "distance": 0.9967424869537354
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 42",
-        "distance": 0.9206910729408264
+        "section": "Page 32",
+        "distance": 1.028817892074585
       },
       {
         "rank": 3,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 32",
-        "distance": 1.0078450441360474
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 55",
+        "distance": 1.058427333831787
       },
       {
         "rank": 4,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 41",
-        "distance": 1.0239582061767578
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 45",
+        "distance": 1.0843017101287842
       },
       {
         "rank": 5,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 45",
-        "distance": 1.053118109703064
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 40",
+        "distance": 1.1057828664779663
       },
       {
         "rank": 6,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 54",
-        "distance": 1.0603845119476318
+        "distance": 1.1085165739059448
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 42",
-        "distance": 1.085042119026184
+        "section": "Page 7",
+        "distance": 1.119590163230896
       },
       {
         "rank": 8,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 56",
-        "distance": 1.0990984439849854
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 41",
+        "distance": 1.1440460681915283
       }
     ]
   },
@@ -346,55 +346,55 @@
     "question": "How does UEL describe Vision 2028?",
     "expected_source_provisional": "uel_annual_report_2023_24.pdf",
     "label_status": "provisional",
-    "latency_seconds": 0.257,
+    "latency_seconds": 0.2603,
     "retrieved": [
       {
         "rank": 1,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 41",
-        "distance": 0.7591536045074463
+        "distance": 1.0137429237365723
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 3",
-        "distance": 0.8449289202690125
+        "distance": 1.0508726835250854
       },
       {
         "rank": 3,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 7",
-        "distance": 0.9724505543708801
-      },
-      {
-        "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 36",
-        "distance": 0.9961169958114624
-      },
-      {
-        "rank": 5,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 24",
-        "distance": 1.0370146036148071
-      },
-      {
-        "rank": 6,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 41",
-        "distance": 1.0383702516555786
-      },
-      {
-        "rank": 7,
         "source": "uel_annual_report_2024_25.pdf",
         "section": "Page 4",
         "distance": 1.063615083694458
       },
       {
+        "rank": 4,
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 7",
+        "distance": 1.0689058303833008
+      },
+      {
+        "rank": 5,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 4",
+        "distance": 1.1027517318725586
+      },
+      {
+        "rank": 6,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 24",
+        "distance": 1.1240220069885254
+      },
+      {
+        "rank": 7,
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 6",
+        "distance": 1.135077953338623
+      },
+      {
         "rank": 8,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 22",
-        "distance": 1.0655262470245361
+        "section": "Page 28",
+        "distance": 1.145827293395996
       }
     ]
   },
@@ -403,55 +403,55 @@
     "question": "How does UEL describe its role as a local anchor institution?",
     "expected_source_provisional": "uel_annual_report_2023_24.pdf",
     "label_status": "provisional",
-    "latency_seconds": 0.2938,
+    "latency_seconds": 0.2453,
     "retrieved": [
       {
         "rank": 1,
-        "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 32",
-        "distance": 0.7960668206214905
+        "source": "uel_annual_report_2023_24.pdf",
+        "section": "Page 26",
+        "distance": 0.7554264068603516
       },
       {
         "rank": 2,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 26",
-        "distance": 0.8354395627975464
+        "section": "Page 44",
+        "distance": 0.8967539072036743
       },
       {
         "rank": 3,
         "source": "uel_annual_report_2024_25.pdf",
-        "section": "Page 26",
-        "distance": 0.8637515902519226
+        "section": "Page 24",
+        "distance": 0.9208377003669739
       },
       {
         "rank": 4,
-        "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 24",
-        "distance": 0.8791503310203552
+        "source": "uel_annual_report_2024_25.pdf",
+        "section": "Page 26",
+        "distance": 0.9267725944519043
       },
       {
         "rank": 5,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 25",
-        "distance": 0.9004173874855042
+        "section": "Page 22",
+        "distance": 0.9411777257919312
       },
       {
         "rank": 6,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 27",
-        "distance": 0.9134539365768433
+        "section": "Page 25",
+        "distance": 0.9602908492088318
       },
       {
         "rank": 7,
         "source": "uel_annual_report_2023_24.pdf",
-        "section": "Page 18",
-        "distance": 0.9212113618850708
+        "section": "Page 27",
+        "distance": 0.9614226818084717
       },
       {
         "rank": 8,
         "source": "uel_annual_report_2023_24.pdf",
         "section": "Page 27",
-        "distance": 0.9259326457977295
+        "distance": 0.9862540364265442
       }
     ]
   },
@@ -460,55 +460,55 @@
     "question": "Where can student outcomes data be downloaded from the Office for Students?",
     "expected_source_provisional": "ofs_student_outcomes.html",
     "label_status": "provisional",
-    "latency_seconds": 0.2846,
+    "latency_seconds": 0.2393,
     "retrieved": [
       {
         "rank": 1,
         "source": "ofs_student_outcomes.html",
         "section": "Webpage",
-        "distance": 0.6192732453346252
+        "distance": 0.7617703080177307
       },
       {
         "rank": 2,
         "source": "ofs_student_outcomes.html",
         "section": "Webpage",
-        "distance": 0.704927921295166
+        "distance": 0.7814967632293701
       },
       {
         "rank": 3,
         "source": "ofs_student_outcomes.html",
         "section": "Webpage",
-        "distance": 0.8416775465011597
+        "distance": 0.9276447296142578
       },
       {
         "rank": 4,
         "source": "ofs_student_outcomes.html",
         "section": "Webpage",
-        "distance": 0.8774577379226685
+        "distance": 1.0373549461364746
       },
       {
         "rank": 5,
-        "source": "ofs_student_outcomes.html",
-        "section": "Webpage",
-        "distance": 0.9173277616500854
+        "source": "institutional_performance.xlsx",
+        "section": "Student Satisfaction",
+        "distance": 1.0520713329315186
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Satisfaction",
-        "distance": 1.05622398853302
+        "distance": 1.053021788597107
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
-        "section": "Programme Performance",
-        "distance": 1.0639029741287231
+        "section": "Student Satisfaction",
+        "distance": 1.0543173551559448
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Satisfaction",
-        "distance": 1.0654526948928833
+        "distance": 1.0716220140457153
       }
     ]
   },
@@ -517,55 +517,55 @@
     "question": "What is the reported first-year undergraduate retention rate?",
     "expected_source_provisional": "institutional_performance.txt",
     "label_status": "provisional",
-    "latency_seconds": 0.257,
+    "latency_seconds": 0.2494,
     "retrieved": [
       {
         "rank": 1,
         "source": "institutional_performance.txt",
         "section": "STUDENT RETENTION",
-        "distance": 0.5065134167671204
+        "distance": 0.5612763166427612
       },
       {
         "rank": 2,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5682838559150696
+        "distance": 0.5850139856338501
       },
       {
         "rank": 3,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.573110044002533
+        "distance": 0.5898780226707458
       },
       {
         "rank": 4,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5842037796974182
+        "distance": 0.5927043557167053
       },
       {
         "rank": 5,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5853874087333679
+        "distance": 0.5927152037620544
       },
       {
         "rank": 6,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.5974214673042297
+        "distance": 0.5956299901008606
       },
       {
         "rank": 7,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6079275608062744
+        "distance": 0.5959445238113403
       },
       {
         "rank": 8,
         "source": "institutional_performance.xlsx",
         "section": "Student Retention",
-        "distance": 0.6437748074531555
+        "distance": 0.604552686214447
       }
     ]
   }

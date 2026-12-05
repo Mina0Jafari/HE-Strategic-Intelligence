@@ -16,7 +16,7 @@ if str(ROOT) not in sys.path:
 
 from document_retriever import search_documents  # noqa: E402
 
-BENCHMARK = Path(__file__).with_name('benchmark_questions.csv')
+BENCHMARK = Path(__file__).with_name("retrieval_benchmark_questions.csv")
 OUTPUT_DIR = Path(__file__).parent / 'results'
 TOP_K_VALUES = (3, 5, 8)
 
@@ -24,7 +24,7 @@ TOP_K_VALUES = (3, 5, 8)
 def matches_expected_source(hit, benchmark_row):
     if hit.get('source') != benchmark_row['expected_source'].strip():
         return False
-    expected_section = benchmark_row['expected_section'].strip()
+    expected_section = benchmark_row.get('expected_section', '').strip()
     return not expected_section or hit.get('section') == expected_section
 
 
@@ -40,7 +40,8 @@ def main():
         start = time.perf_counter()
         hits = search_documents(case['question'], n_results=max(TOP_K_VALUES))
         latency = round(time.perf_counter() - start, 4)
-        verified = case['label_status'].strip().lower() == 'verified'
+        label_status = case.get('label_status', 'provisional').strip().lower()
+        verified = label_status == 'verified'
         entries = []
         for rank, hit in enumerate(hits, 1):
             passage = hit.get('text', '') or ''
@@ -66,8 +67,8 @@ def main():
         predictions.append({
             'question_id': case['question_id'], 'question': case['question'],
             'expected_source_provisional': case['expected_source'],
-            'expected_section_provisional': case['expected_section'],
-            'label_status': case['label_status'], 'latency_seconds': latency,
+            'expected_section_provisional': case.get('expected_section', ''),
+            'label_status': label_status, 'latency_seconds': latency,
             'retrieved': entries,
         })
         for k in TOP_K_VALUES:
@@ -75,7 +76,7 @@ def main():
                      if matches_expected_source(hit, case)]
             score_rows.append({
                 'question_id': case['question_id'], 'split': case['split'],
-                'k': k, 'label_status': case['label_status'],
+                'k': k, 'label_status': label_status,
                 'source_hit_at_k': int(bool(ranks)) if verified else '',
                 'reciprocal_rank': round(1/ranks[0], 5) if (verified and ranks) else (0.0 if verified else ''),
                 'latency_seconds': latency,

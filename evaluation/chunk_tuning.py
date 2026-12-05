@@ -18,7 +18,7 @@ from document_retriever import load_text_sections, load_external_records, split_
 from pypdf import PdfReader
 
 EVAL = PROJECT / 'evaluation'
-BENCHMARK = EVAL / 'benchmark_questions.csv'
+BENCHMARK = EVAL / 'retrieval_benchmark_questions.csv'
 RESULTS = EVAL / 'results'
 EXPERIMENT_DB = EVAL / 'chunk_tuning_chroma'  # NOT the application's chroma_db/
 CHUNK_SIZES = (500, 1000, 1500)

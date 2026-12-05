@@ -100,7 +100,7 @@ def govuk_url_in_question(question):
 
 
 class RetrievalAgent:
-    def __init__(self, top_k=3, model="gpt-4.1-mini"):
+    def __init__(self, top_k=5, model="gpt-4.1-mini"):
         self.top_k = top_k
         self.model = model
         self.name = "Retrieval Agent"
@@ -466,7 +466,7 @@ class RetrievalAgent:
 
 
 if __name__ == "__main__":
-    agent = RetrievalAgent(top_k=3)
+    agent = RetrievalAgent(top_k=5)
     for question in [
         "How many students are enrolled at Anglia Ruskin University in 2024/25?",
         "Compare continuation rates at University of East London and Anglia Ruskin University.",

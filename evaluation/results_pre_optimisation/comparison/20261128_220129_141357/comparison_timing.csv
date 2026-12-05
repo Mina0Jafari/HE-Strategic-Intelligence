@@ -1,0 +1,7 @@
+question_id,category,system,model,status,retrieval_seconds,generation_seconds,total_seconds,input_tokens,output_tokens,total_tokens,planning_input_tokens,planning_output_tokens,generation_input_tokens,generation_output_tokens,generation_total_tokens,planning_method,selected_sources,retrieval_warnings,evidence_count,error
+Q01,retention,standalone,gpt-4.1-mini,ok,0.0,6.8175,6.8175,309,343,652,,,309,343,652,,[],[],0,
+Q01,retention,single_rag,gpt-4.1-mini,ok,6.5145,13.1512,19.6658,1251,815,2066,288,49,963,766,1729,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],4,
+Q01,retention,multi_agent,gpt-4.1-mini,ok,6.5145,22.5431,29.0576,4399,1882,6281,288,49,4111,1833,5944,validated_llm_plan,"['ofs_outcomes', 'institutional']",[],4,
+Q02,retention,standalone,gpt-4.1-mini,ok,0.0,7.7337,7.7337,312,470,782,,,312,470,782,,[],[],0,
+Q02,retention,single_rag,gpt-4.1-mini,insufficient_evidence,2.7509,0.0,2.7509,,,,291,65,,,,validated_llm_plan,"['ofs_outcomes', 'institutional']","['No verified higher education provider could be identified for the requested official statistics. No alternative institution has been assumed.', 'OfS Outcomes requires a named provider or verified UKPRN.']",0,
+Q02,retention,multi_agent,gpt-4.1-mini,insufficient_evidence,2.7509,0.0,2.7509,,,,291,65,,,,validated_llm_plan,"['ofs_outcomes', 'institutional']","['No verified higher education provider could be identified for the requested official statistics. No alternative institution has been assumed.', 'OfS Outcomes requires a named provider or verified UKPRN.']",0,
